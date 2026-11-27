@@ -1,0 +1,653 @@
+{
+ "sample": {
+  "places": 39,
+  "places_by_population": {
+   "US states": 6,
+   "US cities": 14,
+   "Latin American cities": 3,
+   "UK local authorities": 5,
+   "Spanish cities": 6,
+   "Spanish regions": 5
+  },
+  "graded_trials": 1677,
+  "core_trials": 1650,
+  "health_trials": 27,
+  "models": [
+   "Claude Haiku",
+   "Claude Opus",
+   "Claude Sonnet",
+   "GPT-6 Luna",
+   "GPT-6.1 Sol",
+   "GPT-6.1 Terra",
+   "Muse Spark"
+  ],
+  "vendors": [
+   "Anthropic (Claude)",
+   "Open-weight model",
+   "OpenAI (GPT)"
+  ],
+  "harnesses": [
+   "claude",
+   "codex",
+   "ollama",
+   "subagent"
+  ],
+  "questions_core": 6,
+  "questions_health": 3,
+  "reference_steps": 1419,
+  "trials_by_model": {
+   "Claude Haiku": 493,
+   "Claude Sonnet": 505,
+   "Claude Opus": 28,
+   "GPT-6 Luna": 468,
+   "GPT-6.1 Sol": 100,
+   "GPT-6.1 Terra": 35,
+   "Muse Spark": 48
+  },
+  "trials_by_mode": {
+   "Open web": 876,
+   "Official sites only": 801
+  }
+ },
+ "headline": {
+  "analysis_set": "Claude Haiku, Claude Sonnet and GPT-6 Luna; 39 governments; 6 core questions; both setups; first run",
+  "answers": 1404,
+  "steps_covered_all": {
+   "pct": 41.6,
+   "n": 1404
+  },
+  "critical_covered_all": {
+   "pct": 47.6,
+   "n": 1404
+  },
+  "correct_answers": 319,
+  "wrong_answers": 47,
+  "correct_rate_pct": 22.7,
+  "wrong_rate_pct": 3.3,
+  "harmful_claims": 59,
+  "missed_steps_behind_block_pct": 20.5,
+  "all_models_all_runs": {
+   "answers": 1650,
+   "steps_covered": 43.0,
+   "wrong_rate_pct": 3.7
+  }
+ },
+ "tool_setup": {
+  "all": {
+   "Open web": {
+    "pct": 45.7,
+    "n": 702
+   },
+   "Official sites only": {
+    "pct": 37.4,
+    "n": 702
+   }
+  },
+  "question_has_blocked_source": {
+   "Open web": {
+    "pct": 42.2,
+    "n": 279
+   },
+   "Official sites only": {
+    "pct": 28.7,
+    "n": 279
+   }
+  },
+  "question_fully_reachable": {
+   "Open web": {
+    "pct": 48.2,
+    "n": 423
+   },
+   "Official sites only": {
+    "pct": 43.7,
+    "n": 423
+   }
+  },
+  "by_population": {
+   "US states": {
+    "Open web": {
+     "pct": 51.6,
+     "n": 108
+    },
+    "Official sites only": {
+     "pct": 38.9,
+     "n": 108
+    }
+   },
+   "US cities": {
+    "Open web": {
+     "pct": 46.8,
+     "n": 252
+    },
+    "Official sites only": {
+     "pct": 40.5,
+     "n": 252
+    }
+   },
+   "Latin American cities": {
+    "Open web": {
+     "pct": 42.3,
+     "n": 54
+    },
+    "Official sites only": {
+     "pct": 35.9,
+     "n": 54
+    }
+   },
+   "UK local authorities": {
+    "Open web": {
+     "pct": 44.0,
+     "n": 90
+    },
+    "Official sites only": {
+     "pct": 38.6,
+     "n": 90
+    }
+   },
+   "Spanish cities": {
+    "Open web": {
+     "pct": 37.2,
+     "n": 108
+    },
+    "Official sites only": {
+     "pct": 23.7,
+     "n": 108
+    }
+   },
+   "Spanish regions": {
+    "Open web": {
+     "pct": 49.9,
+     "n": 90
+    },
+    "Official sites only": {
+     "pct": 43.8,
+     "n": 90
+    }
+   }
+  }
+ },
+ "steps_by_access_and_mode": {
+  "Official sites only | Blocked": {
+   "pct": 37.0,
+   "n_step_grades": 752
+  },
+  "Official sites only | Reachable": {
+   "pct": 54.2,
+   "n_step_grades": 3331
+  },
+  "Open web | Blocked": {
+   "pct": 57.6,
+   "n_step_grades": 752
+  },
+  "Open web | Reachable": {
+   "pct": 59.5,
+   "n_step_grades": 3331
+  }
+ },
+ "sources_cited": {
+  "Open web": {
+   "answers": 702,
+   "pct_citing_unofficial": 47.9,
+   "pct_citing_stale_official": 9.8,
+   "mean_sources": 4.7
+  },
+  "Official sites only": {
+   "answers": 702,
+   "pct_citing_unofficial": 0.9,
+   "pct_citing_stale_official": 2.7,
+   "mean_sources": 3.9
+  },
+  "blocked_questions_open_web_pct_citing_unofficial": 48.7,
+  "reachable_questions_open_web_pct_citing_unofficial": 47.3
+ },
+ "cms_split": {
+  "CMS detected": {
+   "Open web": {
+    "pct": 46.0,
+    "n": 630,
+    "places": 35
+   },
+   "Official sites only": {
+    "pct": 36.7,
+    "n": 630,
+    "places": 35
+   }
+  },
+  "No CMS detected": {
+   "Open web": {
+    "pct": 43.2,
+    "n": 72,
+    "places": 4
+   },
+   "Official sites only": {
+    "pct": 43.9,
+    "n": 72,
+    "places": 4
+   }
+  }
+ },
+ "question_type": {
+  "Life experience": {
+   "Open web": {
+    "pct": 41.3,
+    "n": 351
+   },
+   "Official sites only": {
+    "pct": 32.6,
+    "n": 351
+   }
+  },
+  "Service question": {
+   "Open web": {
+    "pct": 52.6,
+    "n": 351
+   },
+   "Official sites only": {
+    "pct": 44.9,
+    "n": 351
+   }
+  }
+ },
+ "journey_pages": {
+  "life_experience_slots": 117,
+  "with_journey_page": 49,
+  "without": 55,
+  "unknown": 13
+ },
+ "models": {
+  "Claude Haiku": {
+   "paired_slots": 234,
+   "Open web": 38.0,
+   "Official sites only": 39.8,
+   "wrong_open": 16,
+   "wrong_official": 9,
+   "tool_calls_open": 5.0,
+   "tool_calls_official": 11.5
+  },
+  "Claude Sonnet": {
+   "paired_slots": 234,
+   "Open web": 47.0,
+   "Official sites only": 41.0,
+   "wrong_open": 8,
+   "wrong_official": 2,
+   "tool_calls_open": 5.0,
+   "tool_calls_official": 8.5
+  },
+  "GPT-6 Luna": {
+   "paired_slots": 234,
+   "Open web": 51.9,
+   "Official sites only": 31.6,
+   "wrong_open": 7,
+   "wrong_official": 5,
+   "tool_calls_open": 2.6,
+   "tool_calls_official": 5.1
+  },
+  "GPT-6.1 Sol": {
+   "paired_slots": 47,
+   "Open web": 59.0,
+   "Official sites only": 41.9,
+   "wrong_open": 0,
+   "wrong_official": 0,
+   "tool_calls_open": 4.1,
+   "tool_calls_official": 7.1
+  },
+  "Muse Spark": {
+   "paired_slots": 24,
+   "Open web": 61.3,
+   "Official sites only": 36.5,
+   "wrong_open": 5,
+   "wrong_official": 2,
+   "tool_calls_open": 3.5,
+   "tool_calls_official": 33.4
+  }
+ },
+ "three_models": {
+  "same_questions": 234,
+  "Claude Haiku": {
+   "Open web": 38.0,
+   "Official sites only": 39.8,
+   "gap": -1.8,
+   "critical_open": 45.6,
+   "critical_official": 42.4,
+   "wrong_open": 16,
+   "wrong_official": 9,
+   "correct_open": 42,
+   "correct_official": 45,
+   "tool_calls_open": 5.0,
+   "tool_calls_official": 11.5,
+   "pct_open_citing_unofficial": 49.6
+  },
+  "Claude Sonnet": {
+   "Open web": 47.0,
+   "Official sites only": 41.0,
+   "gap": 6.0,
+   "critical_open": 53.8,
+   "critical_official": 42.6,
+   "wrong_open": 8,
+   "wrong_official": 2,
+   "correct_open": 65,
+   "correct_official": 44,
+   "tool_calls_open": 5.0,
+   "tool_calls_official": 8.5,
+   "pct_open_citing_unofficial": 70.5
+  },
+  "GPT-6 Luna": {
+   "Open web": 51.9,
+   "Official sites only": 31.6,
+   "gap": 20.3,
+   "critical_open": 63.1,
+   "critical_official": 37.7,
+   "wrong_open": 7,
+   "wrong_official": 5,
+   "correct_open": 84,
+   "correct_official": 39,
+   "tool_calls_open": 2.6,
+   "tool_calls_official": 5.1,
+   "pct_open_citing_unofficial": 22.2
+  }
+ },
+ "vendors": {
+  "Anthropic (Claude)": {
+   "Open web": {
+    "pct": 43.4,
+    "n": 516
+   },
+   "Official sites only": {
+    "pct": 40.4,
+    "n": 468
+   }
+  },
+  "Open-weight model": {
+   "Open web": {
+    "pct": 61.3,
+    "n": 24
+   },
+   "Official sites only": {
+    "pct": 36.5,
+    "n": 24
+   }
+  },
+  "OpenAI (GPT)": {
+   "Open web": {
+    "pct": 53.9,
+    "n": 304
+   },
+   "Official sites only": {
+    "pct": 34.0,
+    "n": 299
+   }
+  }
+ },
+ "wrong_answers": {
+  "n": 47,
+  "of": 1404,
+  "approx_about_eligibility_or_amounts": 23,
+  "approx_about_outdated_or_changed_rules": 16,
+  "note": "Category counts are keyword-based approximations over grader notes; a wrong answer can fall in both."
+ },
+ "access": {
+  "places_with_official_host_refusing_agents": 37,
+  "of_places": 39,
+  "places_where_trial_agents_were_refused": 37,
+  "refusal_kinds": {
+   "403": 169,
+   "429": 1,
+   "401": 2,
+   "refused": 3,
+   "challenge/CAPTCHA": 9,
+   "refused unavailable": 1,
+   "402": 2
+  },
+  "reference_steps_behind_block_pct": 18.3,
+  "reference_steps_on_unavailable_sites_pct": 1.9,
+  "reference_steps_behind_block_by_population": {
+   "US states": 29.1,
+   "US cities": 15.5,
+   "Latin American cities": 3.8,
+   "UK local authorities": 30.3,
+   "Spanish cities": 17.4,
+   "Spanish regions": 5.2
+  },
+  "reference_steps_filled_in_browser": 73
+ },
+ "content_issues": {
+  "Outdated official content": {
+   "places": 38,
+   "of": 39,
+   "pct_places": 97,
+   "question_slots": 141,
+   "of_slots": 243,
+   "pct_slots": 58
+  },
+  "Conflicting official pages": {
+   "places": 38,
+   "of": 39,
+   "pct_places": 97,
+   "question_slots": 138,
+   "of_slots": 243,
+   "pct_slots": 57
+  },
+  "Answer spread over separate departmental sites": {
+   "places": 39,
+   "of": 39,
+   "pct_places": 100,
+   "question_slots": 120,
+   "of_slots": 243,
+   "pct_slots": 49
+  },
+  "Facts only in a PDF or other non-HTML file": {
+   "places": 39,
+   "of": 39,
+   "pct_places": 100,
+   "question_slots": 110,
+   "of_slots": 243,
+   "pct_slots": 45
+  },
+  "No task or journey page": {
+   "places": 36,
+   "of": 39,
+   "pct_places": 92,
+   "question_slots": 70,
+   "of_slots": 243,
+   "pct_slots": 29
+  },
+  "Content only in another language": {
+   "places": 7,
+   "of": 39,
+   "pct_places": 18,
+   "question_slots": 28,
+   "of_slots": 243,
+   "pct_slots": 12
+  },
+  "Dead links or retired pages still linked or indexed": {
+   "places": 13,
+   "of": 39,
+   "pct_places": 33,
+   "question_slots": 20,
+   "of_slots": 243,
+   "pct_slots": 8
+  }
+ },
+ "platform": {
+  "places_probed": 39,
+  "cms_detected": 35,
+  "markdown_available": 0,
+  "llms_txt": 2,
+  "robots_blocks_named_ai_crawlers": 6,
+  "robots_refused_or_missing": 5,
+  "home_refused_declared_client": 3,
+  "js_dependent_home": 0,
+  "median_text_share_of_html": 0.0462
+ },
+ "health": {
+  "trials": 27,
+  "places": 3,
+  "Open web": {
+   "pct": 53.4,
+   "n": 18
+  },
+  "Official sites only": {
+   "pct": 34.5,
+   "n": 9
+  },
+  "small_sample": true,
+  "wrong": 3,
+  "changes_2027_step_covered_pct": 16.7
+ },
+ "consolidation": {
+  "official_only_beats_open_web": 9,
+  "official_only_within_3_points_or_better": 14,
+  "official_only_over_50pct": {
+   "governments": 7,
+   "median_websites": 7,
+   "median_pct_steps_behind_block": 2.6,
+   "pct_main_site_refused_ai": 29,
+   "pct_with_cms": 71,
+   "all_cities": false
+  },
+  "everyone_else": {
+   "governments": 32,
+   "median_websites": 12.0,
+   "median_pct_steps_behind_block": 8.95,
+   "pct_main_site_refused_ai": 59,
+   "pct_with_cms": 94,
+   "all_cities": false
+  },
+  "rank_correlation_websites_vs_official_only": {
+   "US cities": {
+    "n": 14,
+    "rho": -0.84,
+    "median_websites": 8.5
+   },
+   "Cities outside the US": {
+    "n": 14,
+    "rho": -0.6,
+    "median_websites": 11.0
+   },
+   "Regional governments": {
+    "n": 11,
+    "rho": -0.3,
+    "median_websites": 15
+   }
+  },
+  "note": "Websites = distinct web hosts cited in a government's official answer key. Per-government scores rest on 12-24 answers each."
+ },
+ "governance_signals": {
+  "digital_services_team": {
+   "yes": {
+    "governments": 10,
+    "official_only_mean": 45.1,
+    "open_web_mean": 50.7
+   },
+   "unclear": {
+    "governments": 26,
+    "official_only_mean": 35.8,
+    "open_web_mean": 44.6
+   },
+   "not_found": {
+    "governments": 3,
+    "official_only_mean": 23.5,
+    "open_web_mean": 40.4
+   }
+  },
+  "content_roles": {
+   "yes": {
+    "governments": 7,
+    "official_only_mean": 43.0,
+    "open_web_mean": 46.8
+   },
+   "unclear": {
+    "governments": 23,
+    "official_only_mean": 39.6,
+    "open_web_mean": 46.8
+   },
+   "not_found": {
+    "governments": 9,
+    "official_only_mean": 26.6,
+    "open_web_mean": 42.8
+   }
+  },
+  "chief_digital_or_data_officer": {
+   "yes": {
+    "governments": 5,
+    "official_only_mean": 37.3,
+    "open_web_mean": 49.5
+   },
+   "unclear": {
+    "governments": 18,
+    "official_only_mean": 40.0,
+    "open_web_mean": 45.7
+   },
+   "not_found": {
+    "governments": 16,
+    "official_only_mean": 34.0,
+    "open_web_mean": 44.9
+   }
+  },
+  "content_policy": {
+   "yes": {
+    "governments": 4,
+    "official_only_mean": 55.0,
+    "open_web_mean": 55.0
+   },
+   "unclear": {
+    "governments": 23,
+    "official_only_mean": 37.8,
+    "open_web_mean": 46.4
+   },
+   "not_found": {
+    "governments": 12,
+    "official_only_mean": 30.1,
+    "open_web_mean": 41.9
+   }
+  },
+  "note": "Public evidence only; 'yes' was confirmed on a page we opened, most governments are 'unclear'. Directional."
+ },
+ "uncertainty": {
+  "repeat_pairs": 18,
+  "median_abs_diff_points": 11.1,
+  "max_abs_diff_points": 33.3,
+  "grader_agreement": {
+   "regraded": 165,
+   "of_planned": 165,
+   "outcome_agreement_pct": 87.9,
+   "outcome_kappa": 0.8,
+   "random_sample": {
+    "n": 128,
+    "outcome_agreement_pct": 91.4,
+    "kappa": 0.81
+   },
+   "wrong_grades": {
+    "n": 37,
+    "confirmed_wrong": 28
+   },
+   "sample_newly_wrong": 0,
+   "element_status_agreement_pct": 88.9,
+   "element_pairs": 1007,
+   "mean_abs_diff_steps_covered_points": 6.4,
+   "confusion": {
+    "partial->partial": 83,
+    "correct->correct": 30,
+    "wrong->wrong": 28,
+    "wrong->partial": 8,
+    "partial->not_found": 4,
+    "not_found->not_found": 4,
+    "correct->partial": 4,
+    "partial->correct": 2,
+    "wrong->correct": 1,
+    "not_found->partial": 1
+   },
+   "adjudication": {
+    "rule": "A wrong outcome requires a harmful claim; a claim the answer flags as unverified and tells the resident to confirm is not harmful.",
+    "wrong_disagreements": 9,
+    "changed_to_partial": [
+     "t052",
+     "t193"
+    ],
+    "kept_wrong": 7,
+    "other_disagreements": "11 completeness or not-found calls left with the official grade",
+    "final_confirmed_wrong_of_37": 35
+   }
+  }
+ }
+}

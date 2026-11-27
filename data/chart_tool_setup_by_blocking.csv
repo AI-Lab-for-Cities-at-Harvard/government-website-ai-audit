@@ -1,0 +1,7 @@
+group,tool_setup,steps_covered_pct,n_trials
+all,Open web,45.7,702
+all,Official sites only,37.4,702
+question_fully_reachable,Open web,48.2,423
+question_fully_reachable,Official sites only,43.7,423
+question_has_blocked_source,Open web,42.2,279
+question_has_blocked_source,Official sites only,28.7,279

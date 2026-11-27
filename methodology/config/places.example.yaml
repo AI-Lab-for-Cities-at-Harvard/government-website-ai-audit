@@ -1,0 +1,12 @@
+# Copy to config/places.yaml and fill in for your own audit. Not published with results.
+full_names:          # slug -> name used in the trial prompt ("a resident of ...")
+  example-city-xx: "Example City, State"
+display_names:       # slug -> short name for dashboards
+  example-city-xx: "Example City"
+health_county:       # state slug -> county named in health question H2
+  example-state: "Example County"
+official_extra:      # public bodies outside the country's government suffix, per country code
+  US: ["example-county-hospital.org"]
+  CO: []
+  ES: []
+leak_terms: []       # extra names that must never appear in public files

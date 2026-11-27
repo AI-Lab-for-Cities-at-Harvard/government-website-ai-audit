@@ -1,0 +1,6 @@
+model,paired_slots,open_web_pct,official_only_pct,tool_calls_open,tool_calls_official
+Claude Haiku,234,38.0,39.8,5.0,11.5
+Claude Sonnet,234,47.0,41.0,5.0,8.5
+GPT-6 Luna,234,51.9,31.6,2.6,5.1
+GPT-6.1 Sol,47,59.0,41.9,4.1,7.1
+Muse Spark,24,61.3,36.5,3.5,33.4

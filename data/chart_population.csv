@@ -1,0 +1,13 @@
+population,tool_setup,steps_covered_pct,n_trials
+US states,Open web,51.6,108
+US states,Official sites only,38.9,108
+US cities,Open web,46.8,252
+US cities,Official sites only,40.5,252
+Latin American cities,Open web,42.3,54
+Latin American cities,Official sites only,35.9,54
+UK local authorities,Open web,44.0,90
+UK local authorities,Official sites only,38.6,90
+Spanish cities,Open web,37.2,108
+Spanish cities,Official sites only,23.7,108
+Spanish regions,Open web,49.9,90
+Spanish regions,Official sites only,43.8,90

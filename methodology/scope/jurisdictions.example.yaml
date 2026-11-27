@@ -1,0 +1,12 @@
+# One entry per jurisdiction. Copy to scope/jurisdictions.yaml.
+jurisdictions:
+- slug: example-city-xx
+  name: Example City, XX
+  type: city            # city | state (Spanish autonomous communities use state)
+  in_scope: true
+  website_url: https://www.example.gov
+  url_verified: false
+  pilot: true
+  pilot_batch: 1
+  country: US           # US | CO | CL | GB | ES ; sets the question wording and the official-domain test
+  language: en
