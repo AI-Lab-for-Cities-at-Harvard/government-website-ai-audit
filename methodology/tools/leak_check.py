@@ -26,13 +26,29 @@ for f in AUDIT.glob("runs/*/results/access/blocked.csv"):
     for r in csv.DictReader(open(f)): terms.add(r["host"].split(":")[0].removeprefix("www."))
 EXTRA = yaml.safe_load((AUDIT / "config" / "places.yaml").read_text()).get("leak_terms", []) if (AUDIT / "config" / "places.yaml").exists() else []
 terms |= set(EXTRA)
-terms = {t for t in terms if t and len(t) >= 4}
+# every name the tools use for a place (prompt names, dashboard names, counties), plus each one's base name
+try:
+    import sys as _sys
+    _sys.path.insert(0, str(AUDIT / "tools"))
+    import run_trials as _rt
+    for v in list(getattr(_rt, "FULLNAME", {}).values()) + list(getattr(_rt, "HEALTH_COUNTY", {}).values()):
+        terms.add(v); terms.add(re.split(r",| \(", v)[0].removeprefix("the ").strip())
+except Exception:
+    pass
+_cfg = AUDIT / "config" / "places.yaml"
+if _cfg.exists():
+    _pl = yaml.safe_load(_cfg.read_text()) or {}
+    for k in ("full_names", "display_names", "health_county"):
+        for v in (_pl.get(k) or {}).values():
+            terms.add(v); terms.add(re.split(r",| \(", v)[0].strip())
+# Short slugs (e.g. two-letter state codes) are too common to match; every other term is kept, short names as whole words.
+terms = {t for t in terms if t and (len(t) >= 4 or not t.islower())}
 ALLOW_FILE = AUDIT / "tools" / "leak_check_allow.txt"   # one exact phrase per line that is allowed (for example a generic national domain)
 allow = [l.strip() for l in ALLOW_FILE.read_text().splitlines() if l.strip() and not l.startswith("#")] if ALLOW_FILE.exists() else []
-# hosts and slugs match case-insensitively; names match case-sensitively as whole words (so a short place name does not match inside a longer word)
+# hosts and slugs match case-insensitively (so a capitalised host name is still caught); names match case-sensitively as whole words (so a short place name does not match inside a longer word)
 hostlike = sorted({t for t in terms if "." in t or "-" in t and t.islower()}, key=len, reverse=True)
 names = sorted(terms - set(hostlike), key=len, reverse=True)
-pat = re.compile("|".join([re.escape(t) for t in hostlike] + [r"(?<![A-Za-zÀ-ÿ])" + re.escape(t) + r"(?![a-zà-ÿ])" for t in names]))
+pat = re.compile("|".join(["(?i:" + re.escape(t) + ")" for t in hostlike] + [r"(?<![A-Za-zÀ-ÿ])" + re.escape(t) + r"(?![a-zà-ÿ])" for t in names]))
 
 
 def text_of(p: Path) -> str:
@@ -51,7 +67,7 @@ for f in files:
     if f.suffix not in (".md", ".txt", ".json", ".csv", ".html", ".py", ".yaml", ".yml", ".docx", ".js"): continue
     t = text_of(f)
     for ph in allow:  # allowed only as a standalone token, so e.g. "<council>.gov.uk" is still caught
-        t = re.sub(r"(?<![\w-])(?<!\w\.)" + re.escape(ph) + r"(?![\w-])", " ", t)
+        t = re.sub(r"(?<![\w-])(?<!\w\.)" + re.escape(ph) + r"(?![\w-])", " ", t, flags=re.I)
     for m in pat.finditer(t):
         s = max(0, m.start() - 50); hits.append(f"{f}: …{t[s:m.end() + 50].strip()}…")
 for h in hits[:200]: print(h)

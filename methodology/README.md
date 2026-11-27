@@ -28,3 +28,10 @@ Requirements: Python 3.11+, `pyyaml`, `httpx`, `lxml`; the CLIs for whichever AI
 - Official sources only in answer keys; blocked sources are recorded as data, never worked around.
 - The grader never sees which model or tool produced an answer.
 - Respect robots.txt and keep request rates low; never solve a CAPTCHA or change client to get past a block.
+
+## Security
+
+Trial agents read untrusted web pages, and a page can try to instruct them (prompt injection). The runner gives each
+agent CLI a minimal environment and an empty working directory, and Codex runs in a read-only sandbox, but a
+read-only sandbox can still read files. Run trials as a separate operating-system user, or in a container, with no
+API keys, `.env` files or other secrets on disk. Review logged tool actions (`rule_breaks`) after each run.

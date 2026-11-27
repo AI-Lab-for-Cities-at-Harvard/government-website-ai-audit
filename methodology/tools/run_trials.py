@@ -161,6 +161,14 @@ def parse_json(text):
     except Exception: return None
 
 
+# Agents read untrusted web pages. Child CLIs get a minimal environment (no API keys or tokens beyond what the CLI
+# itself needs) and run in an empty temporary directory. Codex runs with a read-only sandbox, but a read-only sandbox
+# can still READ files: run trials as a separate user or in a container with no secrets on disk (see the README).
+_SAFE_ENV_KEYS = ("PATH", "HOME", "USER", "LANG", "LC_ALL", "TMPDIR", "SHELL", "TERM", "CODEX_HOME", "XDG_CONFIG_HOME")
+def _child_env():
+    return {k: v for k, v in os.environ.items() if k in _SAFE_ENV_KEYS}
+
+
 def run_codex(tid, model, ptext, logdir):
     with tempfile.TemporaryDirectory() as wd:
         sch = Path(wd) / "schema.json"; sch.write_text(json.dumps(SCHEMA))
@@ -168,7 +176,7 @@ def run_codex(tid, model, ptext, logdir):
         t0 = time.time()
         p = subprocess.run(["codex", "--search", "exec", "--skip-git-repo-check", "--ephemeral", "-s", "read-only", "-m", model,
                             "-C", wd, "--json", "--output-schema", str(sch), "-o", str(out), ptext],
-                           stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=1200)
+                           stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=1200, env=_child_env())
         dur = round(time.time() - t0)
         (logdir / f"{tid}.jsonl").write_text(p.stdout)
         last = out.read_text() if out.exists() else ""
@@ -198,7 +206,7 @@ def run_claude(tid, model, ptext, logdir):
         t0 = time.time()
         p = subprocess.run(["claude", "-p", ptext, "--model", model, "--tools", "WebSearch,WebFetch", "--allowedTools", "WebSearch", "WebFetch",
                             "--output-format", "stream-json", "--verbose"],
-                           cwd=wd, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=1200)
+                           cwd=wd, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=1200, env=_child_env())
         dur = round(time.time() - t0)
     (logdir / f"{tid}.jsonl").write_text(p.stdout)
     actions, result, usage = [], "", {}
