@@ -2,25 +2,44 @@
 // Usage: node md2docx.js <in.md> <figs-dir> <out.docx>
 const fs = require("fs"), path = require("path");
 const { Document, Packer, Paragraph, TextRun, HeadingLevel, Table, TableRow, TableCell, WidthType, ShadingType,
-        ImageRun, AlignmentType, LevelFormat, BorderStyle } = require("docx");
+        ImageRun, AlignmentType, LevelFormat, BorderStyle, ExternalHyperlink } = require("docx");
 const [, , IN, FIGS, OUT] = process.argv;
 const md = fs.readFileSync(IN, "utf8").split("\n");
 const FIGMAP = { "1": "fig1_blocking.png", "2": "fig2_steps_access.png", "3": "fig3_question_type.png",
                  "4": "fig4_content_issues.png", "6": "fig5_models.png", "7": "fig7_websites.png", "8": "fig8_three_models.png" };
 const CONTENT_W = 9360; // 6.5in at 1in margins, US Letter
 
-function runs(text, base = {}) {   // **bold** and *italic*
-  const out = []; const re = /(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g; let last = 0, m;
+function runs(text, base = {}) {   // **bold**, *italic*, `code`, [link](url)
+  const out = []; const re = /(\[[^\]]+\]\([^)\s]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)/g; let last = 0, m;
   while ((m = re.exec(text))) {
     if (m.index > last) out.push(new TextRun({ text: text.slice(last, m.index), ...base }));
     const t = m[0];
-    if (t.startsWith("**")) out.push(new TextRun({ text: t.slice(2, -2), bold: true, ...base }));
+    if (t.startsWith("[")) { const lm = t.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+      out.push(new ExternalHyperlink({ link: lm[2], children: runs(lm[1], { ...base, style: "Hyperlink" }) })); }
+    else if (t.startsWith("**")) out.push(new TextRun({ text: t.slice(2, -2), bold: true, ...base }));
     else if (t.startsWith("`")) out.push(new TextRun({ text: t.slice(1, -1), font: "Consolas", ...base }));
     else out.push(new TextRun({ text: t.slice(1, -1), italics: true, ...base }));
     last = m.index + t.length;
   }
   if (last < text.length) out.push(new TextRun({ text: text.slice(last), ...base }));
   return out;
+}
+function box(lines) {   // a "> " block becomes a shaded one-cell panel with a coloured left edge
+  const inner = lines.map(l => l.replace(/^>\s?/, ""));
+  const paras = [];
+  for (const l of inner) {
+    if (!l.trim()) continue;
+    const b = l.match(/^- (.*)/);
+    if (b) paras.push(new Paragraph({ numbering: { reference: "bul", level: 0 }, spacing: { after: 100 }, children: runs(b[1], { size: 21 }) }));
+    else paras.push(new Paragraph({ spacing: { after: 100 }, children: runs(l.trim(), { size: 21 }) }));
+  }
+  const none = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
+  return new Table({ width: { size: CONTENT_W, type: WidthType.DXA }, columnWidths: [CONTENT_W],
+    borders: { top: none, bottom: none, left: none, right: none, insideHorizontal: none, insideVertical: none },
+    rows: [new TableRow({ cantSplit: false, children: [new TableCell({ width: { size: CONTENT_W, type: WidthType.DXA },
+      shading: { type: ShadingType.CLEAR, fill: "F2F5F9", color: "auto" },
+      borders: { top: none, bottom: none, right: none, left: { style: BorderStyle.SINGLE, size: 24, color: "2F6DB5" } },
+      margins: { top: 140, bottom: 80, left: 220, right: 180 }, children: paras })] })] });
 }
 function cell(text, header, w) {
   return new TableCell({ width: { size: w, type: WidthType.DXA },
@@ -40,6 +59,8 @@ const kids = []; let i = 0, figN = 0;
 while (i < md.length) {
   const l = md[i];
   if (!l.trim()) { i++; continue; }
+  if (l.startsWith(">")) { const block = []; while (i < md.length && md[i].startsWith(">")) block.push(md[i++]);
+    kids.push(box(block)); kids.push(new Paragraph({ spacing: { after: 160 }, children: [] })); continue; }
   if (l.startsWith("|")) { const block = []; while (i < md.length && md[i].startsWith("|")) block.push(md[i++]);
     kids.push(table(block)); kids.push(new Paragraph({ spacing: { after: 120 }, children: [] })); continue; }
   const fig = l.match(/\*\*\[Figure (\d)[^\]]*\]\*\*/);
@@ -72,6 +93,9 @@ const H = (size, before, after) => ({ run: { font: "Aptos Display", size, bold: 
 const doc = new Document({
   styles: {
     default: { document: { run: { font: "Aptos", size: 22 } } },
+    characterStyles: [
+  { id: "Hyperlink", name: "Hyperlink", basedOn: "DefaultParagraphFont", run: { color: "0563C1", underline: { type: "single" } } },
+    ],
     paragraphStyles: [
       { id: "Heading2", name: "Heading 2", basedOn: "Normal", next: "BodyText", quickFormat: true, ...H(32, 360, 120), paragraph: { spacing: { before: 360, after: 120 }, keepNext: true, outlineLevel: 1 } },
       { id: "Heading3", name: "Heading 3", basedOn: "Normal", next: "BodyText", quickFormat: true, ...H(28, 280, 100), paragraph: { spacing: { before: 280, after: 100 }, keepNext: true, outlineLevel: 2 } },

@@ -10,6 +10,66 @@ The main analysis uses three AI models that answered every question for every go
 
 - every official website that refused the AI tool.
 
+What residents were told
+
+Residents already ask AI tools how to get help from their government. When an answer is wrong, the resident acts on it: they apply for a program that has ended, think they qualify when they don't, or file an application that gets rejected. Wrong answers were not common, 3% of answers, but they clustered where mistakes cost residents most: who qualifies, what something costs, and rules that recently changed. They came in three forms, and each has a fix that a government controls.
+
+**How common this is:** in the main set, 47 of 1,404 answers (3.3%) contained a wrong claim that would send a resident the wrong way. On the open web, 48% of answers cited unofficial sources and 10% cited an outdated official page. With official sites only, outdated pages fell to 3%.
+
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr>
+<td><p><strong>1. Other websites filled the gap, and got it wrong</strong></p>
+<ul>
+<li><p><strong>The wrong city's rules.</strong> A resident asked how to rent out their home short-term in a US city. The AI tool found the rules of a different city with the same name in another state, and listed a yearly cap on nights, a compliance certificate and a 5% tax, none of which apply where the resident lives. The city's own rules are spread across four websites.</p></li>
+<li><p><strong>A program that no longer exists.</strong> An uninsured resident of a US state asked where to get care. In two answers the AI tool recommended the state's discount program for low-income patients, which was repealed in July 2025. The state's own page says the program has ended, but clinic and non-profit pages still describe it, and the AI tool relied on them.</p></li>
+<li><p><strong>A requirement a court struck down.</strong> Owners in three Spanish cities were told they need a national registration number to advertise a short-term rental. The Supreme Court annulled that requirement in May and June 2026. The answers relied on a rental-software blog, a property portal and a law-firm note.</p></li>
+</ul>
+<p><strong>How often:</strong> 48% of open-web answers cited at least one unofficial source.</p>
+<p><strong>Why it matters:</strong> when the official answer is hard to find, AI tools use whatever they can find instead. An official page that states the current rule, in one place an AI tool can reach, is the best defence.</p></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr>
+<td><p><strong>2. The open web contradicted the official answer</strong></p>
+<ul>
+<li><p><strong>Who qualifies for a rent subsidy.</strong> A Latin American city's June 2026 announcement lists six priority groups. An AI tool combined it with financial news and added three more: single-parent households, young people aged 18 to 28, and people with disabilities. Residents in those groups would believe they qualify. The answer cited the official page.</p></li>
+<li><p><strong>How long you must have lived there.</strong> A regional government's minimum income requires 3 continuous years of registered residence, or 10 of the last 30. A tax-advice blog said 15 months, and the AI tool repeated it. The regional government's own application page does not state the residence rule, so the blog went unchallenged.</p></li>
+<li><p><strong>A renewal that doesn't exist.</strong> A US city's page says the commercial activity licence needed to open a restaurant never needs renewing. A restaurant-software blog said it must be renewed every year, and the AI tool told the resident so.</p></li>
+</ul>
+<p><strong>How often:</strong> 3.3% of answers contained a wrong claim, and about half of those were about who qualifies or what something costs.</p>
+<p><strong>Why it matters:</strong> AI tools do not always prefer the official source, and residents cannot tell which source is right. Official pages win only when they state the rule completely and explicitly.</p></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<colgroup>
+<col style="width: 100%" />
+</colgroup>
+<tbody>
+<tr>
+<td><p><strong>3. Official sites gave outdated information</strong></p>
+<ul>
+<li><p><strong>Two official pages that disagree.</strong> A US state's human services agency has a newer page explaining the 2025 federal changes to food assistance: refugees and asylees lose eligibility until they become permanent residents. Its older eligibility page still lists them as eligible. Three answers repeated the older page, two of them from AI tools restricted to official sites.</p></li>
+<li><p><strong>An old form still online.</strong> A 2022 block-party application still on a US city's website asks for 10 neighbours' signatures. The current form requires signatures from more than half of the affected households and written notice 15 days ahead. An application following the old form would be incomplete.</p></li>
+<li><p><strong>An old PDF with old hours.</strong> A US city's old sanitation guidelines say to put trash out between 7 and 10 PM the night before collection. The current page says between 5 and 7 PM.</p></li>
+</ul>
+<p><strong>How often:</strong> the answer keys found outdated official content in 58% of the 243 question topics checked and conflicting official pages in 57%. 10% of open-web answers cited an outdated official page; with official sites only, 3% did.</p>
+<p><strong>Why it matters:</strong> limiting AI tools to official sites does not protect residents when the official site contradicts itself. AI tools read every page, including old pages and PDFs that people no longer reach from the menu. Archival schedules and named page owners (Foundation 2) fix this.</p></td>
+</tr>
+</tbody>
+</table>
+
 Key findings
 
 1\. AI tools give residents less than half of what they need
