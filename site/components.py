@@ -55,7 +55,7 @@ def verdict_key(label):
 
 def verdict_short(word):
     w = word.lower()
-    for k in ("strongly supported", "not yet testable", "not tested", "qualified", "supported", "consistent"):
+    for k in ("strongly supported", "supported for cities", "not yet testable", "not tested", "qualified", "supported", "consistent"):
         if w.startswith(k):
             return k[0].upper() + k[1:]
     return word
