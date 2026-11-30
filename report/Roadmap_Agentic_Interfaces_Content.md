@@ -46,7 +46,15 @@ Each recommendation carries a maturity level:
 
 **AI agent:** an AI tool that takes actions on a person’s behalf, such as navigating a website or completing a form.
 
+**Large Language Model (LLM):** the foundational component of an AI tool that generates text based on its inputs.
+
+**Model Context Protocol (MCP):** A connector that allows AI tools to interact with other systems.
+
 **Crawler:** an automated program that indexes or copies web content.
+
+**Token:** a short piece of text that is the unit that an AI model uses to process. It is often used as a unit of usage of AI, since AI models usually are billed based on token usage for input and output.
+
+**Embedding:** AI represents text as mathematical representations; embeddings are the translation of human readable text to these mathematical representations that can represent the relationship between the meaning of words.
 
 ## 1. Content
 
