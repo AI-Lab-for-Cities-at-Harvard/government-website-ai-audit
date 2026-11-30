@@ -274,10 +274,11 @@ if PT.exists():
                                        for v in ("yes", "unclear", "not_found") if (g := [r for r in pt if r[k] == v])} for k in gk}
         F["governance_signals"]["note"] = "Public evidence only; 'yes' was confirmed on a page we opened, most governments are 'unclear'. Directional."
     with open(OUT / "chart_websites_vs_official.csv", "w", newline="") as fh:  # unlabeled points, cities only
-        w_ = csv.writer(fh); w_.writerow(["group", "websites_in_answer", "official_only_pct"])
+        # websites = distinct hosts across a government's six answer keys; official = those passing the official-domain test
+        w_ = csv.writer(fh); w_.writerow(["group", "websites_in_answer_keys", "official_websites_in_answer_keys", "official_only_pct"])
         for k in ("US cities", "Cities outside the US"):
-            for r in sorted(sets[k], key=lambda r: (int(r["number_of_domains"]), float(r["percentage_gov_only"]))):
-                w_.writerow([k, r["number_of_domains"], r["percentage_gov_only"]])
+            for r in sorted(sets[k], key=lambda r: (int(r["number_of_official_domains"]), float(r["percentage_gov_only"]))):
+                w_.writerow([k, r["number_of_domains"], r["number_of_official_domains"], r["percentage_gov_only"]])
 
 # ---------- uncertainty ----------
 reps = defaultdict(dict)

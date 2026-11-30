@@ -1,6 +1,6 @@
 # Columns of governments_anonymized.csv (one row per audited government, anonymized)
 
-One row per audited government. Names, identifiers and audit batch are removed and rows are in random order; `id` is an arbitrary label. Country and level are kept.
+One row per audited government. Names, identifiers and audit batch are removed, rows are in random order and `id` is an arbitrary label. Level of government is kept; `country` is kept except that the Latin American cities are grouped as "Latin America".
 
 - **blocks_ai_over_60pct**: Yes when more than 60% of the official domains the complete answer depends on refused an AI agent (401/402/403/429, bot challenge or CAPTCHA) during the audit. Connection failures and outages don't count.
 - **pct_official_domains_refusing_ai / official_domains_refusing_ai**: the share and count behind that flag.

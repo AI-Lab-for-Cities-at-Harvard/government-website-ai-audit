@@ -1,9 +1,4 @@
 # exact phrases allowed in public files (generic national domains)
-gov.scot
-nhs.scot
-gob.cl
 gov.uk
 nhs.uk
-mygov.scot
-nhsinform.scot
 legislation.gov.uk
