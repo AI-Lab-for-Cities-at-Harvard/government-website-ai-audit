@@ -369,7 +369,7 @@ Of the 104 life experiences where we could check, fewer than half (**49**) had a
 
 Only **7 of 39** governments let AI tools cover more than half of a complete answer from official sites alone. Compared with the other 32:
 
-- **Fewer websites:** a complete answer relied on a median of **7** separate websites, against **12**.
+- **Fewer websites:** the answer keys for our six questions drew on a median of **7** separate websites (**6** official), against **12** (**11** official).
 
 - **Less blocking:** a median of **3%** of steps sat behind a site that refused AI tools, against **9%**.
 
@@ -377,7 +377,7 @@ Only **7 of 39** governments let AI tools cover more than half of a complete ans
 
 - **CMS:** 71% run a CMS we could identify, against 94% of the rest, so having a CMS does not explain the gap.
 
-Among cities, the more separate websites an answer was spread across, the less a city's own sites could answer. The rank correlation was **−0.84** for US cities and **−0.60** for cities elsewhere. For regional governments the pattern was weak (−0.30): their answers span many agencies by design.
+Among cities, the more official websites a city's answers were spread across, the less its own sites could answer. The rank correlation was **−0.69** for US cities and **−0.62** for cities elsewhere; for US cities, each additional official website went with about **3.8** fewer points of a complete answer (Figure A4). For regional governments the pattern was weak (−0.32): their answers span many agencies by design.
 
 <figure>
 <img src="media/image4.png" title="Figure 4" style="width:6in;height:3.63542in" alt="Figure 4" />
