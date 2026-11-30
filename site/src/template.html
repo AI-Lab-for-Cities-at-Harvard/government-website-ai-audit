@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} · Part 1: Content</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="author" content="Santiago Garcés Escobar">
+<meta property="og:title" content="{{TITLE}} · Part 1: Content">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#A51C30">
+<link rel="alternate" type="text/markdown" href="part-1-content.md" title="This report as Markdown">
+<link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23A51C30'/%3E%3Crect x='8' y='9' width='16' height='2.5' fill='%23fff'/%3E%3Crect x='8' y='15' width='12' height='2' fill='%23F1D8DC'/%3E%3Crect x='8' y='20' width='9' height='2' fill='%23F1D8DC'/%3E%3C/svg%3E">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-added>Skip to the report</a>
+
+<header class="runhead" data-added>
+  <a class="runhead-title" href="#cover">A Roadmap for Agentic Interfaces in Government</a>
+  <span class="runhead-section" aria-live="off"><span class="runhead-part">Part 1 · Content</span><span class="runhead-current"></span></span>
+  <button class="runhead-toc" type="button" aria-expanded="false" aria-controls="toc">Contents</button>
+</header>
+
+<main id="main" tabindex="-1">
+  {{COVER}}
+  <div class="layout">
+    {{NAV}}
+    <div class="layout-main">
+      <article class="report" id="top">
+        {{BODY}}
+      </article>
+      <footer class="colophon" data-added>
+        <p class="colophon-lab">AI Lab for Cities at Harvard University</p>
+        <ul class="colophon-links">
+          <li><a href="part-1-content.md">Read this report as Markdown</a></li>
+          <li><a href="part-1-content.pdf">Download the PDF</a></li>
+          <li><a href="{{REPO}}">Methodology, questions, graders and aggregate data</a></li>
+        </ul>
+        <p class="colophon-parts">Part 1: Content · Part 2: Data portals (forthcoming) · Part 3: Transactional systems (forthcoming)</p>
+      </footer>
+    </div>
+  </div>
+</main>
+</body>
+</html>

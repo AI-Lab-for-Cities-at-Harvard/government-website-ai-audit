@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T18:41:07+00:00",
+  "title": "Design System: A Roadmap for Agentic Interfaces in Government",
+  "extensions": {
+    "colorMeta": {
+      "crimson": {
+        "role": "primary",
+        "displayName": "Harvard Crimson",
+        "canonical": "oklch(47.0% 0.170 20.0)",
+        "cssVar": "--crimson",
+        "tonalRamp": [
+          "#1B0304",
+          "#430E13",
+          "#701E25",
+          "#A02F39",
+          "#CC5259",
+          "#E58586",
+          "#FBB6B5",
+          "#FFE3E2"
+        ]
+      },
+      "crimson-deep": {
+        "role": "primary",
+        "displayName": "Deep Crimson",
+        "canonical": "oklch(38.6% 0.140 19.8)",
+        "cssVar": "--crimson-dk",
+        "tonalRamp": [
+          "#180405",
+          "#3E1416",
+          "#69272B",
+          "#963C40",
+          "#C05D60",
+          "#DB8C8C",
+          "#F3BAB9",
+          "#FFE5E4"
+        ]
+      },
+      "crimson-mid": {
+        "role": "primary",
+        "displayName": "Rose",
+        "canonical": "oklch(64.5% 0.116 9.6)",
+        "cssVar": "--crimson-mid",
+        "tonalRamp": [
+          "#160608",
+          "#3A171E",
+          "#622C36",
+          "#8D4351",
+          "#B56472",
+          "#D19099",
+          "#ECBCC3",
+          "#FFE6EA"
+        ]
+      },
+      "blush": {
+        "role": "secondary",
+        "displayName": "Blush",
+        "canonical": "oklch(93.2% 0.021 6.6)",
+        "cssVar": "--pink",
+        "tonalRamp": [
+          "#0D0A0B",
+          "#292223",
+          "#473D3E",
+          "#67595C",
+          "#8B7C7E",
+          "#ADA1A3",
+          "#D1C8C9",
+          "#F2EDEE"
+        ]
+      },
+      "blush-mid": {
+        "role": "secondary",
+        "displayName": "Blush Mid",
+        "canonical": "oklch(82.9% 0.057 7.4)",
+        "cssVar": "--pink-mid",
+        "tonalRamp": [
+          "#11080A",
+          "#301F22",
+          "#52373C",
+          "#775258",
+          "#9C747A",
+          "#BC9BA0",
+          "#DBC4C7",
+          "#F9EAEC"
+        ]
+      },
+      "blush-ink": {
+        "role": "secondary",
+        "displayName": "Blush on Crimson",
+        "canonical": "oklch(87.4% 0.048 6.9)",
+        "cssVar": "--pink-ink",
+        "tonalRamp": [
+          "#10090A",
+          "#2E1F22",
+          "#4F393D",
+          "#735459",
+          "#98767C",
+          "#B89CA1",
+          "#D9C5C8",
+          "#F7EBED"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(23.5% 0.000 89.9)",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5D",
+          "#808080",
+          "#A4A4A4",
+          "#CACACA",
+          "#EEEEEE"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Warm Charcoal",
+        "canonical": "oklch(39.7% 0.009 67.6)",
+        "cssVar": "--ink-2",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#252422",
+          "#423F3D",
+          "#615D59",
+          "#837F7B",
+          "#A7A4A1",
+          "#CCCAC8",
+          "#EFEEED"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Taupe Grey",
+        "canonical": "oklch(48.7% 0.013 63.2)",
+        "cssVar": "--muted",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#262321",
+          "#433F3B",
+          "#625C57",
+          "#867F79",
+          "#A9A39F",
+          "#CDCAC6",
+          "#F0EEEC"
+        ]
+      },
+      "stone-dark": {
+        "role": "neutral",
+        "displayName": "Stone Dark",
+        "canonical": "oklch(61.2% 0.021 72.4)",
+        "cssVar": "--stone-dk",
+        "tonalRamp": [
+          "#0D0B09",
+          "#27231F",
+          "#453F38",
+          "#645C52",
+          "#887F74",
+          "#AAA39B",
+          "#CFCAC3",
+          "#F1EEEA"
+        ]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone",
+        "canonical": "oklch(77.4% 0.020 75.3)",
+        "cssVar": "--stone",
+        "tonalRamp": [
+          "#0C0B09",
+          "#27231F",
+          "#443F38",
+          "#635C53",
+          "#877F75",
+          "#AAA49B",
+          "#CECAC4",
+          "#F1EEEB"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(86.6% 0.018 81.3)",
+        "cssVar": "--hair",
+        "tonalRamp": [
+          "#0C0B09",
+          "#26241F",
+          "#433F39",
+          "#625D54",
+          "#857F75",
+          "#A9A49C",
+          "#CDCAC4",
+          "#F0EEEB"
+        ]
+      },
+      "hairline-light": {
+        "role": "neutral",
+        "displayName": "Light Hairline",
+        "canonical": "oklch(91.2% 0.015 80.7)",
+        "cssVar": "--hair-lt",
+        "tonalRamp": [
+          "#0C0B09",
+          "#262420",
+          "#423F3A",
+          "#615D55",
+          "#847F77",
+          "#A8A49D",
+          "#CDCAC5",
+          "#F0EEEB"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "oklch(95.9% 0.009 84.6)",
+        "cssVar": "--cream",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#252422",
+          "#413F3C",
+          "#5F5D59",
+          "#82807B",
+          "#A6A4A0",
+          "#CCCAC7",
+          "#EFEEED"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "cssVar": "--paper",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#242424",
+          "#404040",
+          "#5D5D5D",
+          "#808080",
+          "#A4A4A4",
+          "#CACACA",
+          "#EEEEEE"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Cover title only, followed by a 5.5rem crimson rule."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "h2 sections and recommendation heads; Part heads step up to clamp(2.2rem, 1.4rem + 2.4vw, 3.1rem) under a 3px crimson rule."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3; h4 1.35rem, h5 1.2rem; finding heads clamp(1.3rem, 1.1rem + 0.6vw, 1.55rem)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text at a 68ch measure; 1.0625rem under 46rem; 10.5pt/1.5 in print."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tracked caps on badges, verdict chips, column heads, case fields, running head, figure titles. Never an eyebrow above a heading."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Tables, chart text (12px to 14px), captions (0.78rem in taupe grey)."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Crimson serif recommendation numbers; rec-row 1.6rem; figure-internal stats 2.1rem to 4.5rem."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Markdown, HTML and llms.txt code panels on ink or cream grounds."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer-edge",
+        "value": "-12px 0 32px -16px rgb(30 30 30 / 0.35)",
+        "purpose": "Slide-in section index under 68rem; the only surface that overlaps text."
+      },
+      {
+        "name": "scroll-hint",
+        "value": "inset -12px 0 10px -10px rgb(30 30 30 / 0.25)",
+        "purpose": "Right edge of a sideways-scrolling table on phones."
+      },
+      {
+        "name": "chip-hover",
+        "value": "0 2px 6px -2px rgb(126 19 35 / 0.45)",
+        "purpose": "Hover on a linked verdict chip."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All transitions: running-head fade (0.3s), drawer slide (0.35s), cover rail arrow."
+      },
+      {
+        "name": "reach-run",
+        "value": "stroke-dashoffset 90 to 0, 1.8s ease-out, staggered 0.1s/0.25s/0.4s, once",
+        "purpose": "The one authored moment: reach diagram lines draw when the figure enters view; off under prefers-reduced-motion."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "scroll-behavior: smooth",
+        "purpose": "Anchor jumps, only when reduced motion is not requested."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "index-drawer",
+        "value": "68rem",
+        "purpose": "Section index becomes a right-hand drawer; title leaves the running head."
+      },
+      {
+        "name": "phone",
+        "value": "46rem",
+        "purpose": "One column everywhere; dot charts become chart rows; verdict table becomes stacked records."
+      },
+      {
+        "name": "print",
+        "value": "@media print / @page letter",
+        "purpose": "PDF edition: margin-box running heads and folios, Part and appendix page breaks, no split panels."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Maturity Badges",
+      "kind": "chip",
+      "refersTo": "badge-foundation",
+      "description": "Foundation outline, Accelerate tinted, Frontier solid; the level is also written in the text.",
+      "html": "<span class=\"ds-badge\">+ Foundation 1</span> <span class=\"ds-badge ds-badge--acc\">++ Accelerate 4</span> <span class=\"ds-badge ds-badge--fr\">+++ Frontier 6</span>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-badge{display:inline-flex;align-items:center;white-space:nowrap;font-family:var(--sans);text-transform:uppercase;letter-spacing:0.12em;font-weight:700;font-size:0.6875rem;line-height:1;padding:0.42em 0.7em 0.38em;border:1px solid var(--crimson);color:var(--crimson);background:var(--paper);text-decoration:none;} .ds-badge--acc{background:var(--pink);} .ds-badge--fr{background:var(--crimson);color:#fff;} .ds-badge:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;}"
+    },
+    {
+      "name": "Verdict Chips",
+      "kind": "chip",
+      "refersTo": "verdict-supported",
+      "description": "Audit verdict per recommendation; linked chips jump to the verdict table row.",
+      "html": "<a href=\"#\" class=\"ds-verdict ds-verdict--sup\">Supported</a> <a href=\"#\" class=\"ds-verdict ds-verdict--qual\">Qualified</a> <a href=\"#\" class=\"ds-verdict\">Consistent</a> <span class=\"ds-verdict ds-verdict--nt\">Not tested</span>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-verdict{display:inline-block;font-family:var(--sans);text-transform:uppercase;letter-spacing:0.12em;font-weight:700;font-size:0.6875rem;line-height:1;padding:0.45em 0.65em 0.4em;border:1px solid var(--crimson);color:var(--crimson);background:var(--paper);text-decoration:none;white-space:nowrap;} .ds-verdict--sup{background:var(--crimson);color:#fff;} .ds-verdict--qual{background:var(--pink);border-color:var(--pink);} .ds-verdict--nt{border-color:var(--muted);color:var(--muted);} a.ds-verdict:hover{box-shadow:0 2px 6px -2px rgb(126 19 35 / 0.45);} a.ds-verdict:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;}"
+    },
+    {
+      "name": "Recommendation Row",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Ruled list row: crimson numeral, text, maturity badge, verdict chip.",
+      "html": "<ol class=\"ds-recs\"><li class=\"ds-rec\"><span class=\"ds-rec-n\">1</span><a href=\"#\" class=\"ds-rec-t\"><strong>Make official content current.</strong> Retire, archive or update what is out of date.</a><span class=\"ds-b\">+ Foundation 1</span><span class=\"ds-v\">Supported</span></li></ol>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-recs{list-style:none;padding:0;margin:0;border-top:1px solid var(--hair);font-family:var(--serif);} .ds-rec{display:grid;grid-template-columns:2.25rem minmax(0,1fr) auto auto;align-items:center;gap:0.5rem 1rem;padding:0.85rem 0;border-bottom:1px solid var(--hair);} .ds-rec-n{font:600 1.6rem/1 var(--serif);color:var(--crimson);} .ds-rec-t{color:var(--ink-2);text-decoration:none;font-size:1.0625rem;line-height:1.45;} .ds-rec-t strong{color:var(--ink);font-weight:650;} .ds-rec-t:hover strong{color:var(--crimson);text-decoration:underline;text-underline-offset:0.18em;} .ds-rec-t:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;} .ds-b,.ds-v{font-family:var(--sans);text-transform:uppercase;letter-spacing:0.12em;font-weight:700;font-size:0.6875rem;line-height:1;padding:0.42em 0.7em 0.38em;border:1px solid var(--crimson);color:var(--crimson);white-space:nowrap;} .ds-v{background:var(--crimson);color:#fff;min-width:9.5rem;text-align:center;}"
+    },
+    {
+      "name": "Case-Study Panel",
+      "kind": "card",
+      "refersTo": "case-panel",
+      "description": "Cream panel with a crimson top rule and a ruled definition list of fields.",
+      "html": "<aside class=\"ds-case\"><h4 class=\"ds-case-h\"><span>Boston:</span> one source for every answer</h4><dl><div><dt>Challenge</dt><dd>Several pages gave different answers to the same question.</dd></div><div><dt>Approach</dt><dd>One owner and one canonical page per topic.</dd></div></dl></aside>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-case{background:var(--cream);border-top:3px solid var(--crimson);padding:clamp(1.25rem,3vw,2rem) clamp(1.25rem,3vw,2.25rem);font-family:var(--serif);color:var(--ink);} .ds-case-h{margin:0 0 1rem;font-size:1.3rem;line-height:1.3;font-weight:600;} .ds-case-h span{color:var(--crimson);} .ds-case dl{margin:0;} .ds-case dl>div{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem;padding:0.85rem 0;border-top:1px solid var(--hair);} .ds-case dt{font-family:var(--sans);text-transform:uppercase;letter-spacing:0.12em;font-weight:700;font-size:0.6875rem;line-height:1;color:var(--crimson);padding-top:0.3rem;} .ds-case dd{margin:0;font-size:1rem;line-height:1.55;}"
+    },
+    {
+      "name": "Example Box",
+      "kind": "card",
+      "refersTo": "example-box",
+      "description": "White box, hairline border, crimson top rule, cream 'often' strip.",
+      "html": "<div class=\"ds-ex\"><h5 class=\"ds-ex-h\"><span>Example 1</span> An outdated permit form</h5><ul><li>The current form is linked from the menu.</li><li>A 2022 PDF is still indexed.</li></ul><p class=\"ds-ex-often\"><strong>What often happens:</strong> an AI tool cites the 2022 form.</p></div>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-ex{border:1px solid var(--hair);border-top:3px solid var(--crimson);padding:clamp(1.25rem,3vw,2rem) clamp(1.25rem,3vw,2.25rem);background:var(--paper);font-family:var(--serif);color:var(--ink);} .ds-ex-h{margin:0 0 1rem;font-size:1.3rem;line-height:1.3;font-weight:600;display:flex;gap:0.6rem;} .ds-ex-h span{color:var(--crimson);} .ds-ex ul{padding-left:1.1rem;} .ds-ex li{margin-bottom:0.75rem;font-size:1rem;line-height:1.55;} .ds-ex li::marker{color:var(--crimson);} .ds-ex-often{background:var(--cream);padding:0.75rem 1rem;font-size:0.975rem;margin:1rem 0 0;} .ds-ex-often strong{color:var(--crimson-dk);}"
+    },
+    {
+      "name": "Crimson Band",
+      "kind": "card",
+      "refersTo": "band",
+      "description": "Full crimson ground for the statement a section's reader carries away.",
+      "html": "<div class=\"ds-band\"><p class=\"ds-band-h\"><strong>Content is the foundation.</strong></p><p class=\"ds-band-t\">AI tools can only be as accurate as the official content they read.</p></div>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-band{background:var(--crimson);color:#fff;padding:clamp(1.25rem,3vw,2rem) clamp(1.25rem,3vw,2.25rem);font-family:var(--serif);} .ds-band-h{font-size:clamp(1.3rem,1.1rem + 0.8vw,1.75rem);line-height:1.32;margin:0 0 0.6rem;} .ds-band-h strong{font-weight:600;} .ds-band-t{margin:0;color:#FBEFF1;max-width:62ch;}"
+    },
+    {
+      "name": "Dot Chart Row (phone)",
+      "kind": "custom",
+      "refersTo": "chart-dot-official",
+      "description": "Phone layout of a dot chart: label and gap, a track with open-web and official dots, values beneath.",
+      "html": "<ul class=\"ds-cr\"><li><p class=\"ds-cr-l\"><span>Trash collection</span><span class=\"ds-cr-g\">+22 pts</span></p><div class=\"ds-cr-t\"><span class=\"ds-cr-s\" style=\"left:48%;width:22%\"></span><span class=\"ds-cr-d ds-cr-d--o\" style=\"left:48%\"></span><span class=\"ds-cr-d ds-cr-d--f\" style=\"left:70%\"></span></div><p class=\"ds-cr-v\"><span class=\"o\">Open web 48%</span><span class=\"f\">Official sites 70%</span></p></li></ul>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-cr{list-style:none;padding:0;margin:0;font-family:var(--sans);} .ds-cr-l{font:500 0.875rem/1.35 var(--sans);margin:0 0 0.4rem;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);} .ds-cr-g{font-weight:700;color:var(--crimson-dk);} .ds-cr-t{position:relative;height:1rem;margin:0 0.5rem;background:linear-gradient(var(--hair),var(--hair)) 0 50%/100% 1px no-repeat;} .ds-cr-s{position:absolute;top:calc(50% - 1.5px);height:3px;background:var(--stone);} .ds-cr-d{position:absolute;top:50%;width:0.85rem;height:0.85rem;border-radius:50%;translate:-50% -50%;} .ds-cr-d--o{background:var(--stone-dk);} .ds-cr-d--f{background:var(--crimson);} .ds-cr-v{display:flex;justify-content:space-between;gap:1rem;font:600 0.78rem var(--sans);margin:0.3rem 0 0;} .ds-cr-v .o{color:#6F675E;} .ds-cr-v .f{color:var(--crimson);}"
+    },
+    {
+      "name": "Data Table",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Inter, tabular numerals, crimson tracked-caps heads over a crimson rule, hairline rows.",
+      "html": "<table class=\"ds-tbl\"><thead><tr><th scope=\"col\">Question group</th><th scope=\"col\">Open web</th><th scope=\"col\">Official</th></tr></thead><tbody><tr><th scope=\"row\">Trash collection</th><td>48%</td><td>70%</td></tr><tr><th scope=\"row\">Permits</th><td>41%</td><td>63%</td></tr></tbody></table>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-tbl{border-collapse:collapse;width:100%;font:400 0.9375rem/1.45 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);} .ds-tbl th,.ds-tbl td{text-align:left;vertical-align:top;padding:0.7rem 0.9rem 0.7rem 0;border-bottom:1px solid var(--hair);} .ds-tbl th[scope=col]{font-family:var(--sans);text-transform:uppercase;letter-spacing:0.12em;font-weight:700;font-size:0.6875rem;line-height:1;color:var(--crimson);border-bottom:1.5px solid var(--crimson);padding-bottom:0.55rem;vertical-align:bottom;} .ds-tbl th[scope=row]{font-weight:500;} .ds-tbl td,.ds-tbl th[scope=col]:not(:first-child){text-align:right;}"
+    },
+    {
+      "name": "Running Head and Contents Toggle",
+      "kind": "nav",
+      "refersTo": "runhead",
+      "description": "Sticky translucent head: title left, Part and current section right, square Contents toggle on narrow screens.",
+      "html": "<header class=\"ds-rh\"><a href=\"#\" class=\"ds-rh-title\">A Roadmap for Agentic Interfaces in Government</a><span class=\"ds-rh-sec\"><span class=\"ds-rh-part\">Part 1</span><span class=\"ds-rh-cur\">Recommendations</span></span><button class=\"ds-rh-toc\" aria-expanded=\"false\">Contents</button></header>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-rh{display:flex;align-items:center;gap:1rem;height:2.75rem;padding:0 1rem;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--hair);font-family:var(--sans);} .ds-rh-title,.ds-rh-part,.ds-rh-cur{text-transform:uppercase;letter-spacing:0.14em;font-size:0.6875rem;white-space:nowrap;} .ds-rh-title{color:var(--muted);font-weight:500;text-decoration:none;overflow:hidden;text-overflow:ellipsis;} .ds-rh-title:hover{color:var(--ink);} .ds-rh-sec{margin-left:auto;display:flex;gap:0.6rem;} .ds-rh-part{color:var(--crimson);font-weight:700;} .ds-rh-cur{color:var(--ink-2);font-weight:600;} .ds-rh-cur::before{content:'\\00B7';margin-right:0.6rem;color:var(--stone-dk);} .ds-rh-toc{font:600 0.75rem var(--sans);letter-spacing:0.06em;color:var(--ink);background:var(--paper);border:1px solid var(--stone);padding:0.4rem 0.75rem;cursor:pointer;} .ds-rh-toc:hover{border-color:var(--ink);} .ds-rh-toc[aria-expanded=true]{background:var(--ink);color:var(--paper);border-color:var(--ink);} .ds-rh-toc:focus-visible,.ds-rh-title:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;}"
+    },
+    {
+      "name": "Section Index",
+      "kind": "nav",
+      "refersTo": "section-index",
+      "description": "Left-margin contents: crimson serif numbers, current entry crimson with aria-current.",
+      "html": "<nav class=\"ds-toc\"><p class=\"ds-toc-h\">Contents</p><ol><li><a href=\"#\"><span class=\"n\">1</span>The problem</a></li><li><a href=\"#\" aria-current=\"location\"><span class=\"n\">2</span>Recommendations</a></li><li class=\"l3\"><a href=\"#\">Foundation 1</a></li></ol></nav>",
+      "css": ":host{--ink:#1E1E1E;--ink-2:#4A4642;--muted:#655E58;--crimson:#A51C30;--crimson-dk:#7E1323;--crimson-mid:#C96E7E;--pink:#F6E3E6;--pink-mid:#E9B8C0;--pink-ink:#F3C9D0;--cream:#F4F1EB;--stone:#BDB4A8;--stone-dk:#8C8276;--hair:#D9D2C6;--hair-lt:#E7E1D7;--paper:#FFFFFF;--serif:\"Source Serif 4\",Georgia,serif;--sans:Inter,system-ui,sans-serif;} .ds-toc{font-family:var(--sans);width:15.5rem;border-right:1px solid var(--hair);padding:1.75rem 1.25rem;} .ds-toc-h{font-family:var(--sans);text-transform:uppercase;letter-spacing:0.12em;font-weight:700;font-size:0.6875rem;line-height:1;font-weight:600;color:var(--muted);margin:0 0 0.9rem;} .ds-toc ol{list-style:none;margin:0;padding:0;} .ds-toc a{display:block;padding:0.3rem 0;font-size:0.8125rem;line-height:1.35;color:var(--ink-2);text-decoration:none;} .ds-toc a:hover{color:var(--crimson);} .ds-toc a[aria-current]{color:var(--crimson);font-weight:600;} .ds-toc a:focus-visible{outline:2px solid var(--crimson);outline-offset:3px;} .ds-toc .n{font-family:var(--serif);color:var(--crimson);font-weight:600;margin-right:0.35rem;} .ds-toc .l3 a{padding-left:0.9rem;font-size:0.78rem;color:var(--muted);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Institutional Page, Made Navigable",
+    "overview": "This is a research report that people read to decide, cite in memos and print for briefings. The system is the PDF edition of the report (the author confirmed it as binding) carried onto the web: a white page, serif text set to a readable measure, crimson used as the report's one voice for numerals, rules and labels, warm-grey structure, cream panels for case material and a crimson band for the statements the reader must carry away. The web adds what paper cannot: a sticky running head that names the current section, a section index in the left margin, deep links to every recommendation and finding, and a phone layout in which every chart turns into readable rows.\n\nDensity is that of a well-set report, not a dashboard. One text column (about 68 characters) carries the argument; figures, tables and panels may step out into a wider column, and only the crimson appendix band and the cover run full width. Nothing floats, glows or lifts: depth is expressed through tonal panels (cream, crimson, ink) and hairline rules. There is one authored motion: the reach diagram's lines draw once when it enters view.\n\nThe same stylesheet prints to the PDF edition: letter pages, running heads and folios in `@page` margins, page breaks before each Part and the appendix, and no element split across a page.",
+    "keyCharacteristics": [
+      "White paper, near-black ink, crimson as the single accent; warm greys for structure and secondary data.",
+      "Source Serif 4 for everything read; Inter for everything scanned (labels, tables, charts, navigation).",
+      "Square corners everywhere; the only round shapes are data dots and lifecycle nodes.",
+      "Flat surfaces; panels are distinguished by fill and a crimson top rule, never by shadow.",
+      "Every chart has a text alternative, a data table and a phone layout.",
+      "One web build, two outputs: the scrolling page and the printed PDF."
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "Crimson is the only hue. Every other colour is a tint of it or a warm grey. A second accent hue is a departure from the PDF edition.",
+        "section": "colors"
+      },
+      {
+        "name": "The Chart Contrast Rule",
+        "body": "Data marks clear 3:1 against white: official sites in crimson, open web in stone dark. Stone and hairline are structure, not data. Meaning is never carried by colour alone: every series is also labelled directly and listed in a data table.",
+        "section": "colors"
+      },
+      {
+        "name": "The Small Text Floor",
+        "body": "Grey text is never lighter than taupe grey (`muted`). Rose and stone are never used for text on white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Read/Scan Split",
+        "body": "Serif for what is read, Inter for what is scanned. A paragraph is never set in Inter; a table, a chart or a label is never set in serif (the one exception is the audience map's row headers, which name governments as text).",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Is Not a Heading Rule",
+        "body": "Tracked caps label a thing that already has content beside it (a badge, a field, a column, a chart). They are never stacked above a section heading as an eyebrow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Page Rule",
+        "body": "Nothing on the page casts a shadow at rest. A shadow appears only where something overlaps the text (the drawer) or signals scroll or hover.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Running Head Exception",
+        "body": "The running head is the only translucent surface: paper at 94% with a 10px blur, so the section name stays legible over scrolling text.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do take every colour from the `:root` tokens; crimson is the only hue.",
+      "Do set reading text in Source Serif 4 at a 68ch measure and set labels, tables and charts in Inter.",
+      "Do keep corners square and depth tonal: cream, crimson or ink panels with a 3px crimson top rule.",
+      "Do encode maturity as outline, tinted and solid fills, with the level also written in the badge text.",
+      "Do give every chart a sentence title, direct labels, a caption, a data table, and a phone layout of chart rows.",
+      "Do draw open-web marks in stone dark (`stone-dark`) and official-website marks in crimson so both clear 3:1.",
+      "Do keep small grey text at taupe grey (`muted`) or darker.",
+      "Do let figures, tables and panels step out to the wide column and keep text in the text column.",
+      "Do keep panels, charts, diagrams and table rows unbroken in print, and start each Part on a new page."
+    ],
+    "donts": [
+      "Don't put a tracked-caps eyebrow or kicker above a heading; labels belong to badges, fields, columns and figures.",
+      "Don't build rows of large headline numbers as a section opener; a number earns display size only inside the figure that explains it.",
+      "Don't give a finding more than one visual; one chart or diagram per finding.",
+      "Don't round corners, add drop shadows to panels or introduce a second accent hue.",
+      "Don't use rose (`crimson-mid`), stone (`stone`) or hairline greys for text on white.",
+      "Don't let colour alone carry a series or a verdict; label it in words.",
+      "Don't change the report's wording in a component; layout may change, words may not."
+    ]
+  }
+}

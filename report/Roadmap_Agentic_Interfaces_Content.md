@@ -311,8 +311,8 @@ The gap between the two shows how much an AI tool depends on the rest of the web
 *Share of the steps in a complete answer that AI tools covered (three models, same questions in both setups).*
 
 <figure>
-<img src="./media/image1.png" title="Figure 1" style="width:6in;height:3.42708in" alt="Figure 1" />
-<figcaption><p><strong>Figure 1.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
+<img src="media/image1.png" title="Figure 1" style="width:6in;height:3.42708in" alt="Figure 1" />
+<figcaption><p><strong>Figure A1.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
 The same pattern holds step by step (partly covered steps count as half):
@@ -323,8 +323,8 @@ The same pattern holds step by step (partly covered steps count as half):
 | Step on a page that refused AI tools | 58%          | 37%                     |
 
 <figure>
-<img src="./media/image2.png" title="Figure 2" style="width:6in;height:3.67708in" alt="Figure 2" />
-<figcaption><p><strong>Figure 2.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
+<img src="media/image2.png" title="Figure 2" style="width:6in;height:3.67708in" alt="Figure 2" />
+<figcaption><p><strong>Figure A2.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
 With web search, AI tools covered blocked information almost as often as reachable information: they found it elsewhere. On official sites alone, a refusal cost residents 17 points per step.
@@ -359,8 +359,8 @@ How often a step sat behind a refusal varied by population: about 30% of steps f
 Life experiences are goals that span several departments, such as opening a restaurant, moving, holding a block party or having a baby. Single-service questions include renewing a license or reporting a pothole. Life experiences scored about 12 points lower in both setups.
 
 <figure>
-<img src="./media/image3.png" title="Figure 3" style="width:6in;height:3.67708in" alt="Figure 3" />
-<figcaption><p><strong>Figure 3.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
+<img src="media/image3.png" title="Figure 3" style="width:6in;height:3.67708in" alt="Figure 3" />
+<figcaption><p><strong>Figure A3.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
 Of the 104 life experiences where we could check, fewer than half (**49**) had a page on the government's own site that walks residents through the whole journey.
@@ -380,8 +380,8 @@ Only **7 of 39** governments let AI tools cover more than half of a complete ans
 Among cities, the more separate websites an answer was spread across, the less a city's own sites could answer. The rank correlation was **−0.84** for US cities and **−0.60** for cities elsewhere. For regional governments the pattern was weak (−0.30): their answers span many agencies by design.
 
 <figure>
-<img src="./media/image4.png" title="Figure 4" style="width:6in;height:3.63542in" alt="Figure 4" />
-<figcaption><p><strong>Figure 4.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
+<img src="media/image4.png" title="Figure 4" style="width:6in;height:3.63542in" alt="Figure 4" />
+<figcaption><p><strong>Figure A4.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
 Consolidating content on fewer, well-run sites, organised around what residents are trying to do, is what separated the best results.
@@ -416,8 +416,8 @@ These are shares of the 243 question topics we checked (a topic is one question 
 - Dead links or retired pages still linked or indexed: **8%**
 
 <figure>
-<img src="./media/image5.png" title="Figure 5" style="width:6in;height:3.26042in" alt="Figure 5" />
-<figcaption><p><strong>Figure 5.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
+<img src="media/image5.png" title="Figure 5" style="width:6in;height:3.26042in" alt="Figure 5" />
+<figcaption><p><strong>Figure A5.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
 #### 7. Rules that change are the trap
@@ -447,8 +447,8 @@ Three models answered the same 234 questions in both setups:
 | GPT-6 Luna (OpenAI) | 52% | 32% | 20 points | 22% | 2.6 / 5.1 |
 
 <figure>
-<img src="./media/image6.png" title="Figure 6" style="width:6in;height:3.42708in" alt="Figure 6" />
-<figcaption><p><strong>Figure 6.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
+<img src="media/image6.png" title="Figure 6" style="width:6in;height:3.42708in" alt="Figure 6" />
+<figcaption><p><strong>Figure A6.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
 - **On official sites alone,** all three landed close together (32% to 41%). What a government publishes sets roughly the same ceiling for every model.
