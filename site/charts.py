@@ -125,8 +125,25 @@ def mark(shape, cx, cy, col, r=6.5):
     return f'<path d="M{cx:.1f} {cy - r - 1:.1f} L{cx + r:.1f} {cy + r - 1:.1f} L{cx - r:.1f} {cy + r - 1:.1f} Z" fill="{col}" fill-opacity="0.9" stroke="#fff" stroke-width="1"/>'
 
 
-def scatter(cid, pts, title, desc, W=720, H=400, cls="chart-svg"):
-    left, right, top, bottom = 64 if W > 500 else 40, 24 if W > 500 else 14, 40 if W > 500 else 84, 52
+T975 = {1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 6: 2.447, 7: 2.365, 8: 2.306, 9: 2.262, 10: 2.228, 11: 2.201, 12: 2.179,
+        13: 2.160, 14: 2.145, 15: 2.131, 16: 2.120, 17: 2.110, 18: 2.101, 19: 2.093, 20: 2.086, 25: 2.060, 30: 2.042}
+
+
+def ols(xs, ys):
+    """Least-squares line with the 95% confidence band of the fitted mean (classical standard errors)."""
+    n = len(xs); mx, my = sum(xs) / n, sum(ys) / n
+    sxx = sum((a - mx) ** 2 for a in xs)
+    b = sum((a - mx) * (c - my) for a, c in zip(xs, ys)) / sxx
+    a0 = my - b * mx
+    s2 = sum((c - a0 - b * a) ** 2 for a, c in zip(xs, ys)) / (n - 2)
+    t = T975.get(n - 2) or T975[min(T975, key=lambda k: abs(k - (n - 2)))]
+    half = lambda x0: t * (s2 * (1 / n + (x0 - mx) ** 2 / sxx)) ** 0.5
+    return {"slope": b, "intercept": a0, "n": n, "lo": min(xs), "hi": max(xs), "half": half,
+            "r2": 1 - s2 * (n - 2) / sum((c - my) ** 2 for c in ys)}
+
+
+def scatter(cid, pts, title, desc, W=720, H=400, cls="chart-svg", fit=None, xlabel="Separate websites across the six answer keys"):
+    left, right, top, bottom = 64 if W > 500 else 40, 24 if W > 500 else 14, (40 if W > 500 else 84) + (0 if not fit or W > 500 else 24), 52
     xs = [p[1] for p in pts]
     xmax = (int(max(xs)) // 5 + 1) * 5
     x = lambda v: left + (W - left - right) * float(v) / xmax
@@ -142,6 +159,10 @@ def scatter(cid, pts, title, desc, W=720, H=400, cls="chart-svg"):
         g.append(mark(shape, lx + 6, ly, col) + f'<text x="{lx + 18}" y="{ly + 4.5}" class="legend-t">{esc(name)}</text>')
         if W > 500:
             lx += 22 + len(name) * 7.4 + 26
+    if fit:
+        ly = 16 if W > 500 else 64
+        g.append(f'<rect x="{lx}" y="{ly - 7}" width="20" height="14" class="fit-band"/><line x1="{lx}" x2="{lx + 20}" y1="{ly}" y2="{ly}" class="fit-line"/>'
+                 f'<text x="{lx + 26}" y="{ly + 4.5}" class="legend-t">US cities trend, shaded 95% band</text>')
     for t in range(0, 81, 20):
         g.append(f'<line x1="{left}" x2="{W - right}" y1="{y(t):.1f}" y2="{y(t):.1f}" class="grid"/>'
                  f'<text x="{left - 10}" y="{y(t) + 4:.1f}" text-anchor="end" class="tick">{t}%</text>')
@@ -149,7 +170,20 @@ def scatter(cid, pts, title, desc, W=720, H=400, cls="chart-svg"):
         g.append(f'<text x="{x(t):.1f}" y="{H - bottom + 20}" text-anchor="middle" class="tick">{t}</text>')
     g.append(f'<line x1="{left}" x2="{W - right}" y1="{y(50):.1f}" y2="{y(50):.1f}" class="ref"/>'
              f'<text x="{W - right}" y="{y(50) - 7:.1f}" text-anchor="end" class="ref-t">Half of a complete answer</text>')
-    g.append(f'<text x="{(left + W - right) / 2:.1f}" y="{H - 8}" text-anchor="middle" class="axis-t">Separate websites a complete answer relied on</text>'
+    if fit:
+        steps = [fit["lo"] + (fit["hi"] - fit["lo"]) * k / 40 for k in range(41)]
+        yv = lambda x0: fit["intercept"] + fit["slope"] * x0
+        upper = " ".join(f"{x(a):.1f},{y(yv(a) + fit['half'](a)):.1f}" for a in steps)
+        lower = " ".join(f"{x(a):.1f},{y(yv(a) - fit['half'](a)):.1f}" for a in reversed(steps))
+        g.append(f'<polygon points="{upper} {lower}" class="fit-band"/>'
+                 f'<line x1="{x(fit["lo"]):.1f}" y1="{y(yv(fit["lo"])):.1f}" x2="{x(fit["hi"]):.1f}" y2="{y(yv(fit["hi"])):.1f}" class="fit-line"/>')
+        ex, ey = x(fit["hi"]), y(yv(fit["hi"]))
+        lx_, ly_ = ex + (14 if W > 500 else 6), y(6)
+        slope = f"{fit['slope']:.1f}".replace("-", "−")
+        g.append(f'<path d="M{ex:.1f} {ey:.1f} L{lx_ - 3:.1f} {ly_ - 14:.1f}" class="fit-lead"/>'
+                 f'<text x="{lx_:.1f}" y="{ly_ - 4:.1f}" class="fit-t">US cities: {slope} points</text>'
+                 f'<text x="{lx_:.1f}" y="{ly_ + 11:.1f}" class="fit-t">per official website</text>')
+    g.append(f'<text x="{(left + W - right) / 2:.1f}" y="{H - 8}" text-anchor="middle" class="axis-t">{esc(xlabel)}</text>'
              + (f'<text transform="translate(16 {(top + H - bottom) / 2:.1f}) rotate(-90)" text-anchor="middle" class="axis-t">Steps covered, official sites only</text>'
                 if W > 500 else f'<text x="0" y="{top - 14}" class="axis-t">Steps covered, official sites only</text>'))
     for grp, wx, v in pts:
@@ -231,14 +265,21 @@ def build_chart(n, source_rows=None):
                 dumbbell("ch3", items, "Steps covered by question type",
                          "Dot chart. " + "; ".join(f"{l}: open web {pct(o)}, official sites only {pct(f)}" for l, o, f, _ in items) + "."), None)
     if n == "4":
-        pts = [(d["group"], float(d["websites_in_answer"]), float(d["official_only_pct"])) for d in rows("chart_websites_vs_official.csv")]
-        desc = (f"Scatter plot of {len(pts)} governments: the number of separate websites a complete answer relied on (horizontal) "
-                f"against the share of steps covered on official sites only (vertical), for US cities and cities outside the US. More websites go with lower scores.")
-        table = gen_table(["Government type", "Websites a complete answer relied on", "Steps covered, official sites only"],
-                          sorted([(g, f"{w:.0f}", pct(v)) for g, w, v in pts], key=lambda r: (r[0], float(r[1]))))
-        return ("The more websites an answer is spread across, the less a city's own sites can answer",
-                scatter("ch4", pts, "Websites per answer vs official-only score", desc)
-                + scatter("ch4m", pts, "", "", W=380, H=420, cls="chart-svg-phone"), table)
+        data = rows("chart_websites_vs_official.csv")
+        pts = [(d["group"], float(d["official_websites_in_answer_keys"]), float(d["official_only_pct"])) for d in data]
+        us = [(w, v) for g_, w, v in pts if g_ == "US cities"]
+        fit = ols([w for w, _ in us], [v for _, v in us])
+        xl = "Official websites across a city's six answer keys"
+        desc = (f"Scatter plot of {len(pts)} cities: the number of separate official websites across the six answer keys (horizontal) "
+                f"against the share of steps covered on official sites only (vertical), for US cities and cities outside the US. "
+                f"More official websites go with lower scores. A fitted line for the {fit['n']} US cities falls {abs(fit['slope']):.1f} points "
+                f"per additional official website (R squared {fit['r2']:.2f}), shown with its 95% confidence band.")
+        table = gen_table(["City group", "Official websites in the answer keys", "All websites in the answer keys", "Steps covered, official sites only"],
+                          sorted([(d["group"], d["official_websites_in_answer_keys"], d["websites_in_answer_keys"], pct(d["official_only_pct"])) for d in data],
+                                 key=lambda r: (r[0], int(r[1]))))
+        return ("The more official websites a city's answers are spread across, the less its own sites can answer",
+                scatter("ch4", pts, "Official websites vs official-only score", desc, fit=fit, xlabel=xl)
+                + scatter("ch4m", pts, "", "", W=380, H=440, cls="chart-svg-phone", fit=fit, xlabel=xl), table)
     if n == "5":
         data = [(d["issue"], d["pct_of_slots"]) for d in rows("chart_content_issues.csv")]
         desc = "Bar chart. " + "; ".join(f"{l}: {pct(v)}" for l, v in data) + "."
