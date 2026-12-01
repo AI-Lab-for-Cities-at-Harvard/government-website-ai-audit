@@ -1,34 +1,38 @@
 # A Roadmap for Agentic Interfaces in Government
 
-## This is the first in a series of 3 publications on investments that Cities, States/Provinces/Territories, and National Governments should make to improve access to information in the age of AI – even to improve human experience.
+## This is the first in a series of three publications on the investments that cities, states, provinces, territories and national governments should make to improve access to government information in the age of AI. The same investments improve the experience of people who use government websites directly.
 
 Written by Santiago Garcés Escobar
 
 Co-Founder of the AI Lab for Cities at Harvard University
 
-With feedback from Fernando Fernandez-Monge from the Bloomberg-Harvard City Leadership Initiative
+With feedback from Fernando Fernandez-Monge from the Bloomberg-Harvard City Leadership Initiative, and Beth Noveck, Director of the Burnes Center for Social Change at Northeastern University
 
 ## The Problem
 
-More people are using AI to access information about government services. However, the cities and regional governments manage their websites using approaches that make this information less reliable. In an initial assessment of government websites included as an appendix in this paper, we identify that over 1 in 5 government websites restrict the access of AI tools. This forces AI tools to rely on third parties to provide information about government services. We also identified that on average these governments had over 10 distinct sites per government, as some departments and agencies maintain their own websites. As a result of these technological and governance gaps, **both people and AI tools, used by people, experience limitations finding complete and accurate information about services they need.** Many of the improvements that will support useful interfaces for government websites will also improve the experience of people using government websites. **In the age of AI, content is context**. The technical barriers to deliver useful access to government services is lower than ever. Cities and other jurisdictions should invest in these improvements and leverage political transitions to unblock organizational and technical foundations for more reliable and useful access for government services.
+More people are using AI to access information about government services. However, many cities and regional governments manage their websites in ways that make this information less reliable. In an initial assessment of government websites (Appendix A), we found that 37 of 39 governments block AI tools on at least one of their official websites, and that about 1 in 5 of the steps residents need sits on a page that refuses AI tools. This forces AI tools to rely on third parties to provide information about government services. We also found that usually a complete answer to a resident’s question was spread across multiple separate websites in a typical government, because some departments and agencies maintain their own websites. On average US cities maintain over 8 sites. As a result of these technological and governance gaps, **both people and the AI tools they use struggle to find complete and accurate information about the services they need.** Many of the improvements that make government websites useful to AI tools will also improve the experience of people using government websites. **In the age of AI, content is context**. The technical barriers to delivering useful access to government services are lower than ever. Cities and other jurisdictions should invest in these improvements and use political transitions to put in place the organizational and technical foundations for more reliable and useful access to government services.
 
 ## How to Use This
 
-If you are a Mayor or Governor (or have recently elected), this report will help you understand what you can do to enable more accurate and useful access to government information. You can pass the recommendations to your transition team, or technical staff – you will understand what recommendations and investments drive improvements.
+If you are a Mayor or Governor (or were recently elected), Part 1 of this report will help you understand what you can do to enable more accurate and useful access to government information. You can pass the recommendations to your transition team or technical staff, and you will understand which recommendations and investments drive improvements.
 
-If you are a technical team, you can take this framework to identify areas of improvement and strategies that can drive optimal investments to improve the experience of your constituents and easing the work of content management in your government. You can take the evaluation methodology to assess the how your content systems support accurate and useful access for AI tools.
+If you are on a technical team, Part 2 and Appendix A are for you. You can use this framework to find areas for improvement and the investments that will most improve the experience of your constituents and ease the work of content management in your government. You can use the evaluation methodology in Appendix A to assess how well your content systems support accurate and useful access for AI tools.
+
+Some terms in this report may be new to you. The Summary ends with a glossary for all readers, and Part 2 opens with a glossary of technical terms.
 
 ## Summary
 
-Residents already use AI tools such as chat assistants, AI search and agents that browse websites and fill in forms to find and act on government information. Currently, these tools have the ability of accessing both official and not official content on the web, without any change on the government’s part. When that content is scattered, outdated or hard to parse, AI tools give residents unreliable answers. Investing in addressing these issues can reduce constituent frustration, errors in filings, energy consumption in AI tools that must exert more effort to find information.
+Residents already use AI tools such as chat assistants, AI search and agents that browse websites and fill in forms to find and act on government information. These tools can already read both official and unofficial content on the web, with no change on the government’s part. When that content is scattered, outdated or hard to parse, AI tools give residents unreliable answers. Fixing these problems can reduce constituent frustration and errors in filings.
 
-This paper sets out a roadmap across three kinds of digital interfaces, ordered by how soon residents’ AI tools are likely to depend on them:
+This series sets out a roadmap across three kinds of digital interfaces, ordered by how soon residents’ AI tools are likely to depend on them:
 
 **Content:** websites, documents, FAQs and regulations
 
 **Data portals:** open data catalogs and APIs
 
 **Transactional systems:** permitting, licensing and benefits enrollment
+
+This first paper covers content. Data portals and transactional systems will follow in the next two papers.
 
 Each recommendation carries a maturity level:
 
@@ -38,43 +42,44 @@ Each recommendation carries a maturity level:
 
 **+++ Frontier.** Emerging practices to track and pilot. Evidence is still limited.
 
-**Terms used in this paper**
+**Glossary for all readers**
 
-**Residents:** the people and businesses government serves.
+For Mayors, Governors, transition teams and anyone new to these terms. Technical terms are defined at the start of Part 2.
 
-## **AI tool:** any AI system a resident uses to find or act on information, including chat assistants and AI search.
+| **Term** | **Definition** |
+|----|----|
+| **Residents** | The people and businesses government serves. |
+| **AI tool** | Any AI system a resident uses to find or act on information, including chat assistants and AI search. |
+| **AI agent** | An AI tool that takes actions on a person’s behalf, such as navigating a website or completing a form. |
+| **Chatbot** | An AI tool that answers questions in a conversation, in its own words. |
+| **AI search** | Search that finds what a person means even when they use different words from the page. It returns a ranked list of pages. |
+| **Content** | The web pages, documents, FAQs and regulations a government publishes for residents. |
+| **Content management system (CMS)** | Software that manages published web content through drafting, review, publication, versioning, archiving, translation and metadata. A CMS is different from a document or records management system, such as SharePoint or Laserfiche, which manages files like PDFs, scanned images. |
+| **Content policy** | The rules that set who owns each page, how often it is reviewed, when it is archived, and the plain-language, accessibility and translation standards it must meet. |
+| **Digital services team** | A team that sets a resident-centered web strategy, researches what residents need and coordinates content across departments. |
+| **Content strategist** | A member of a digital services team who organizes content around the tasks residents are trying to complete. |
+| **Life experience** | A goal that spans several departments, such as opening a restaurant, moving or having a baby. |
+| **Crawler** | An automated program that indexes or copies web content. |
+| **Blocking AI tools** | When a website turns an AI tool away, for example with an error page or a CAPTCHA, so the tool cannot read the page. |
+| **Open web and official sites only** | The two ways the audit asked each question: with the AI tool free to search and read any site, or limited to official government sites. |
 
-**AI agent:** an AI tool that takes actions on a person’s behalf, such as navigating a website or completing a form.
+## Part 1. For Mayors and Governors
 
-**Large Language Model (LLM):** the foundational component of an AI tool that generates text based on its inputs.
+Part 1 covers the decisions that need a Mayor’s or Governor’s backing. Part 2 covers the work of the technical teams who carry them out.
 
-**Model Context Protocol (MCP):** A connector that allows AI tools to interact with other systems.
-
-**Crawler:** an automated program that indexes or copies web content.
-
-**Token:** a short piece of text that is the unit that an AI model uses to process. It is often used as a unit of usage of AI, since AI models usually are billed based on token usage for input and output.
-
-**Embedding:** AI represents text as mathematical representations; embeddings are the translation of human readable text to these mathematical representations that can represent the relationship between the meaning of words.
-
-## 1. Content
-
-What governments should do
+What Mayors and Governors should do
 
 **+ Invest in a single content management system.**
 
-**+ Develop content governance and policies.**
+**+ Identify and empower leaders who will develop content governance and policies.**
 
 **+ Invest in digital services teams with content strategists.**
 
-**++ Use AI to support content authors.**
+**Don’t block AI tools from government websites entirely.**
 
-**++ Enable AI features for residents:** AI search and Markdown versions of pages.
+These are the foundation for everything in Part 2. Without them, AI features make outdated or disorganized content easier to reach.
 
-**+++ Stay attuned to new approaches:** llms.txt, MCP servers and agent skills.
-
-The first three are the foundation. Without them, AI features make outdated or disorganized content easier to reach.
-
-### Why content comes first. Content is Context
+### Content is context: why content comes first
 
 Governments rarely treat web pages, documents, FAQs and regulations as data. For AI tools, they are the most important data a government publishes. They are what an AI tool reads when a resident asks “What permit do I need?” or “Am I eligible?”
 
@@ -82,13 +87,15 @@ Content management is the external-facing part of knowledge management. It is ho
 
 AI tools raise the stakes:
 
-**They are very good at finding things that people don’t.** Crawlers and agents reach pages that are no longer linked or indexed. An outdated page that residents wouldn’t find, can act as a source for an AI tool.
+**They are very good at finding things that people don’t.** Crawlers and agents reach pages that are no longer linked or indexed. An outdated page that residents wouldn’t find can still be a source for an AI tool.
 
-**They misread layout.** Like screen readers, AI tools struggle when the visual layout does not match the underlying structure. Examples include PDFs, and pages where items appear side by side but are not related in the code (Figure 1).
+**How governments manage their websites.**
 
-*Figure 1. a department contact page where two columns appear to pair each department with its grant programs. The HTML lists them separately, so a screen reader or AI tool reads them out of order.*
+Websites have usually been owned jointly by IT (technology) and Communications (strategy), with Communications usually reporting to the Mayor or chief executive. More recently, digital services teams set a resident-centered web strategy and own key pages such as the home page. However, most content is developed and maintained by a broad set of content owners distributed across all departments and agencies. These subject matter experts are busy, and managing the primary source of information for the public is usually one of many duties. When a government has a consolidated CMS, articles that are set to be published are reviewed by a member of the digital services team. When there are multiple content systems, communications teams in each department or agency apply their own editorial process. *Content strategy teams need better tools to see what information exists and where; content authors need better tools to reduce the time and friction to maintain accurate and consistent constituent-focused content.*
 
-### + Foundation 1: Invest in a content management system
+### 
+
+### + Foundation 1: Invest in a single content management system
 
 A web content management system (CMS) manages the lifecycle of published content: drafting, review, publication, versioning, archiving, translation and metadata (the descriptive information that helps people and search engines find content).
 
@@ -106,15 +113,15 @@ A CMS lets many content authors publish at scale while keeping content consisten
 
 **Better search:** structured content and metadata improve retrieval for people, search engines and AI tools.
 
-Most governments nowadays have a content management system. A CMS *enables* the management of content, and in the case of some government specific CMS they allow governments to use templates and structure that is useful in other jurisdictions. But often a CMS in of itself will not deliver major improvements.
+Most governments now have a content management system. A CMS *enables* the management of content, and some CMS built for government let governments reuse templates and structures that work in other jurisdictions. But a CMS by itself often does not deliver major improvements.
 
-Most cities and states tend to have multiple content management systems. This redundancy decreases the effectiveness of content management practices. In our preliminary audit, cities and states with information scattered across multiple pages deliver less accurate and complete information to constituents using AI tools.
+Most cities and states have multiple content management systems. This redundancy makes content management less effective. In our preliminary audit, cities and states with information scattered across multiple websites gave less accurate and complete information to constituents using AI tools.
 
-Every other recommendation in this section depends on it.
+Every other recommendation in this report depends on consolidating content in a single CMS.
 
 ### + Foundation 2: Develop content governance and policies
 
-A CMS makes rules possible, but only policies make them happen. In Boston, the improvement from AI search (Accelerate 5) prompted the City’s first content management policy. The policy included an archival schedule that automatically retires time-bound content such as events and news. The CMS is what made rules like these enforceable. Taking outdated content off the website and out of the search index means residents, and the AI tools they use, retrieve current and accurate information.
+A CMS makes rules possible, but only policies make them happen. In Boston, the improvement from AI search (Accelerate 5, in Part 2) prompted the City’s first content management policy. The policy included an archival schedule that automatically retires time-bound content such as events and news. The CMS is what made rules like these enforceable. Taking outdated content off the website and out of the search index means residents, and the AI tools they use, retrieve current and accurate information.
 
 At a minimum, a content policy should set:
 
@@ -130,105 +137,37 @@ translation standards
 
 ### + Foundation 3: Invest in digital services teams with content strategists
 
-Residents do not experience government the way government is organized. Opening a restaurant means securing financing, designing a dining room and planning a menu, *and* pulling construction permits and passing fire and health inspections. Moving to a new city means finding a home and hiring movers, *and* getting a parking permit for the moving truck or a new driver’s license. Yet the information for each step lives under the department that administers it: construction permits under the Building Department, fire code inspections under the Fire Marshal.
+Residents do not experience government the way government is organized. Opening a restaurant means securing financing, designing a dining room and planning a menu, *and* pulling construction permits and passing fire and health inspections. Moving to a new city means finding a home and hiring movers and getting a parking permit for the moving truck or a new driver’s license. Yet the information for each step lives under the department that administers it: construction permits under the Building Department, fire code inspections under the Fire Marshal.
 
 **When content is organized, in structure and in substance, around what residents are trying to accomplish, it is clearer to residents and more likely to be retrieved by an AI tool answering a resident’s question.**
 
-This work needs dedicated people: content strategists and designers in a digital services team who research resident needs, organize content around tasks and coordinate across departments. Neither a CMS nor AI replaces them. The next recommendation makes them more effective.
+This work needs dedicated people: content strategists and designers in a digital services team who research resident needs, organize content around tasks and coordinate across departments. Neither a CMS nor AI replaces them. Accelerate 4, in Part 2, shows how AI can make them more effective.
 
-### ++ Accelerate 4: Use AI to support content authors
+### Don’t block AI tools from government websites entirely
 
-AI can show content teams where content fails residents and help restructure it, which stretches limited research capacity further.
+Protecting public infrastructure from abusive traffic, including denial-of-service attacks, is important. But blocking AI tools completely, including headless browsers, means the public misses an opportunity to find reliable information that matters to them. In our audit, 37 of 39 governments blocked AI tools on at least one official website. Ask your technical team to configure layered protection with web application firewalls (WAFs) and bot detection tools. These can block malicious bots that harm the performance of the site while letting through AI agents that support legitimate use.
 
-**How governments manage their websites.**
+### What the audit found
 
-Websites had usually been owned in a partnership between IT (technology) and Communications (strategy), where the Communications function usually sits under a Mayor or Chief executive. More recently, digital service teams set a resident centric web strategy, and own key pages like the main landing page. However, most content is developed and maintained by a broad set of content owners distributed across all departments and agencies. These subject matter experts are busy, managing the primary source of information for the public is usually one of many duties. When a government has a consolidated CMS, articles that are set to be published are reviewed by a member of the digital services team. When there are multiple content systems, communications teams in each department or agency will apply their own editorial process. *Content strategy teams need better tools to understand the landscape of information, content authors need better tools to reduce the time and friction to maintain accurate and consistent constituent-focused content.*
+We asked AI tools the questions residents ask, on the websites of 39 governments in four countries, and graded every answer against a complete answer. Appendix A has the full results and method. Six results matter most for leaders.
 
-**Case study: Boston. Restaurateurs want to open restaurants, not get an electrical permit.**
+- **AI tools give residents less than half of what they need.** On average, an answer covered 42% of the steps in a complete official answer, and only 23% of answers were fully correct.
 
-*Challenge:* Permits are filed one by one, by department. The City could not see the larger experiences residents were trying to complete.
+- **Nearly every government blocks AI tools somewhere.** 37 of 39 governments had at least one official website that refused an AI tool.
 
-*What they did:* Boston combined traditional natural language processing (clustering) with LLM labeling of the free-text comments in its permitting system. This produced a classification of permit “experiences” (such as opening a restaurant) and applied it to historical permit data.
+- **Blocking does not stop residents from asking.** On the open web, AI tools found blocked information on other pages instead, and 48% of open-web answers cited at least one unofficial source.
 
-*Result:* The City could measure how often each experience occurs and which administrative permits it involves. That let the team focus interviews and other slow, specialized research where it mattered most.
+- **Answers fail when residents’ needs cross departments.** Life experiences, such as opening a restaurant, scored about 12 points lower than single-service questions.
 
-**Case study: New Jersey. One website, many audiences.**
+- **Governments that keep answers on fewer websites answer better on their own.** In the 7 governments whose own sites answered best, a complete answer relied on a median of 7 websites, against 12 for the rest.
 
-*Challenge:* The Division of Elections website serves campaigns, candidates, county election officials and voters. Only some information is relevant to each audience, and language familiar to one group puts off others.
+- **Outdated and conflicting official content is common.** The answer keys found outdated official content in 58% of the question topics checked, and conflicting official pages in 57%.
 
-*What they did:* The Division worked with AI for Impact, a program of the Burnes Center for Social Impact at Northeastern University, to build MAX, a semantic accessibility tool. Tools like Google Lighthouse assess a site’s technical performance, but few tools assess whether content makes sense to its audience. MAX identifies which sections of the site target which audience. It can also simulate a visitor with a specific goal and report where that visitor gets stuck.
+### Wrong information residents hear from AI
 
-*Result:*
+Residents already ask AI tools how to get help from their government. When an answer is wrong, the resident acts on it: they apply for a program that has ended, think they qualify when they don't, or file an application that gets rejected. Wrong answers were not common (3% of answers), but they are more prevalent in areas that have the biggest impact to residents: qualifications for programs, costs and fees, and recently updated rules.
 
-*These tools don’t replace user research. They help content teams decide where to focus it.*
-
-### ++ Accelerate 5: Enable AI features for residents
-
-**AI search.** AI represents language as vectors (embeddings) that place words and sentences with similar meanings close together, even when the text differs. “Barber shop” and “small business” share no words but are semantically close. Residents search in their own terms, not the terms government uses, and even well-researched content cannot anticipate every phrasing.
-
-AI search is not a chatbot. It returns a ranked list of the content most relevant to what a person is looking for. In Boston, AI search produced a 4x improvement in satisfaction with search results compared with the previous tool, without any other configuration changes. AI search can be procured from vendors or enabled natively in many CMS platforms.
-
-**Markdown versions of pages.** AI tools read content as text. HTML carries layout and rendering instructions that matter to browsers but not to an AI tool, so an AI tool reading a typical web page processes many unnecessary tokens. Markdown keeps the content and its basic structure and drops the rest. Drupal and WordPress offer third-party modules that serve pages as Markdown with no extra work for content authors. **Serving Markdown substantially reduces the tokens an AI tool needs to read a page, and with them its cost and energy use.**
-
-### +++ Frontier 6: Stay attuned to new approaches
-
-AI tools such as ChatGPT and Claude browse through search engines and headless (non-visual) browsers. Many do not yet look for Markdown versions of a page automatically, though this is changing. Site owners can signal that a Markdown version exists.
-
-Today, AI tools have no standard way to learn how a government website is structured. Crawlers have long been guided by robots.txt, which controls access to pages, and by sitemaps, which list pages and when they were last updated. Three newer approaches are emerging:
-
-**llms.txt** is a proposed file that describes a site’s structure for AI tools. The State of Maryland may be the first government to publish one for Maryland.gov. Evidence so far suggests that major AI tools rarely read these files. They cost little to publish but should not be a priority.
-
-**MCP servers and agent skills** package a site’s structure, along with tools to parse it, for AI tools to use directly. For example, the Immigration MCP developed by Ana María Garces (my Immigration attorney sister) and me github.com/sgarcese/uscis-mcp does this for USCIS policy content.
-
-**New protocols and standards** for agent access are likely. Assign someone to track them and revisit this section yearly.
-
-At their best, these approaches improve the experience of both AI agents and the people who rely on the information.
-
-Don’ts
-
-**Don’t block AI tools from accessing government websites entirely**. Using web application filters and resources to protect our public infrastructure from abusive traffic, including denial of service attacks is important. But if you block completely the access of AI tools, including blocking headless browsers, will lead to the public missing an opportunity to find reliable information that matters to them. You can configured layered protection with WAFs, and bot detection tools that can block malicious bots that harm the performance of the page, while letting AI agents that are supporting legitimate use.
-
-**Don’t build MCP servers or chatbots that copy website content as a workaround for missing content management.** You will maintain two sources of truth, and they will drift apart.
-
-**Don’t confuse a chatbot with AI search.** Residents searching a site need ranked, current results.
-
-**Don’t let AI-generated content audits replace user research. Complement your content management practices with AI, but research with users is the golden standard.**
-
-**Don’t jump to frontier formats before the foundation.** A Markdown version of outdated content is still outdated.
-
-## Further Reading
-
-In 2026 we saw several incidents of AI tools accessing government information in Australia and the United States without proper authorization. Preventing access of restricted government information from AI tools is another important area of work. Good content management practices can help reduce these risks – for instance, we can minimize the risk of having a confidential document posted on the website with reviews before posting content, a common feature of CMS, and by auditing links. However, there is also a growing need to detect abusive and nefarious bots from government websites.
-
-The Beeck Center at Georgetown University has a great report, *Making Government a Trusted Source in AI Systems,* discussing how modern web application filters can block AI tools and bots more selectively. They also explain the different types of traffic that AI tools drive to government websites: scrapping for model training, search indexing, and user traffic. We can see some of the differences in government answer traffic from different AI models, so there appears to be value in letting AI models access government information for training, but real-time access for rapidly changing information is also critical.
-
-<https://beeckcenter.georgetown.edu/report/making-government-a-trusted-source-in-ai-systems/>
-
-Another great article comes from the Open Government Partnership and POPVOX Foundation, *The Machine-Legible Record: In an Age of AI Agents, Government Open Data Needs an Update*. Municipal codes, zoning codes, budget books, state codes of regulation, federal law, etc. all of these are critical information resources managed and published by governments, especially legislative branches. These documents are highly structured and usually hosted in specialized systems. This article calls for key improvements to these systems to enable AI access. MCPs and other AI tools that provided structured and reliable access to regulatory information would complement the recommendations included in the *Roadmap for Agentic Interfaces*.
-
-# Appendix A: An Audit of Cities and States/Regional Government Websites
-
-This section was written by Claude Opus 5.5 based on an analysis directed by Santiago Garcés Escobar and built using Claude. It seemed valid to assess the accessibility of government websites for AI than AI.
-
-The methodology and the findings, with redacted names of the governments audited can be found at <https://github.com/AI-Lab-for-Cities-at-Harvard/government-website-ai-audit>. Individual governments can contact the author to get the results of the audit, or request an audit.
-
-## What an audit of government websites found
-
-To test this roadmap against what residents actually experience, we asked AI tools the questions residents ask, on the websites of 39 governments in four countries. We graded every answer against a complete official answer.
-
-The main analysis uses three AI models that answered every question for every government, once with the open web and once restricted to official sites: 1,404 answers. We recorded:
-
-- every step each answer covered or missed;
-
-- every claim that would send a resident the wrong way;
-
-- every official website that refused the AI tool.
-
-### What residents were told
-
-Residents already ask AI tools how to get help from their government. When an answer is wrong, the resident acts on it: they apply for a program that has ended, think they qualify when they don't, or file an application that gets rejected. Wrong answers were not common, 3% of answers, but they clustered where mistakes cost residents most: who qualifies, what something costs, and rules that recently changed. They came in three forms, and each has a fix that a government controls.
-
-**How common this is:** in the main set, 47 of 1,404 answers (3.3%) contained a wrong claim that would send a resident the wrong way. On the open web, 48% of answers cited unofficial sources and 10% cited an outdated official page. With official sites only, outdated pages fell to 3%.
+**How common this is:** in our audit, 47 of 1,404 answers (3.3%) contained a wrong claim that would mislead a resident. On the open web, 48% of answers cited unofficial sources and 10% cited an outdated official page. With official sites only, outdated pages fell to 3%.
 
 <table>
 <colgroup>
@@ -238,12 +177,12 @@ Residents already ask AI tools how to get help from their government. When an an
 <tr>
 <td><p><strong>1. Other websites filled the gap, and got it wrong</strong></p>
 <ul>
-<li><p><strong>The wrong city's rules.</strong> A resident asked how to rent out their home short-term in a US city. The AI tool found the rules of a different city with the same name in another state, and listed a yearly cap on nights, a compliance certificate and a 5% tax, none of which apply where the resident lives. The city's own rules are spread across four websites.</p></li>
-<li><p><strong>A program that no longer exists.</strong> An uninsured resident of a US state asked where to get care. In two answers the AI tool recommended the state's discount program for low-income patients, which was repealed in July 2025. The state's own page says the program has ended, but clinic and non-profit pages still describe it, and the AI tool relied on them.</p></li>
+<li><p><strong>The wrong city's rules.</strong> A resident asked how to rent out their home short-term in a US city. The AI tool found the rules of a different city with the same name in another state, and listed a yearly cap on nights, a compliance certificate and a 5% tax, none of which apply where the resident lives. The actual city posted its own rules spread across four websites.</p></li>
+<li><p><strong>A program that no longer exists.</strong> An uninsured resident of a US state asked where to get care. In two answers the AI tool recommended the state's discount program for low-income patients, which was repealed in July 2025. The state's own page says the program has ended, but clinic and non-profit pages still describe the program, and the AI tool used them to generate its answer.</p></li>
 <li><p><strong>A requirement a court struck down.</strong> Owners in three Spanish cities were told they need a national registration number to advertise a short-term rental. The Supreme Court annulled that requirement in May and June 2026. The answers relied on a rental-software blog, a property portal and a law-firm note.</p></li>
 </ul>
 <p><strong>How often:</strong> 48% of open-web answers cited at least one unofficial source.</p>
-<p><strong>Why it matters:</strong> when the official answer is hard to find, AI tools use whatever they can find instead. An official page that states the current rule, in one place an AI tool can reach, is the best defence.</p></td>
+<p><strong>Why it matters:</strong> when the official answer is hard to find, AI tools use whatever they can find instead. To minimize the chance that AI uses outdated information from a third-party, have an official page that states the current rule in a single place that is accessible to AI.</p></td>
 </tr>
 </tbody>
 </table>
@@ -258,10 +197,10 @@ Residents already ask AI tools how to get help from their government. When an an
 <ul>
 <li><p><strong>Who qualifies for a rent subsidy.</strong> A Latin American city's June 2026 announcement lists six priority groups. An AI tool combined it with financial news and added three more: single-parent households, young people aged 18 to 28, and people with disabilities. Residents in those groups would believe they qualify. The answer cited the official page.</p></li>
 <li><p><strong>How long you must have lived there.</strong> A regional government's minimum income requires 3 continuous years of registered residence, or 10 of the last 30. A tax-advice blog said 15 months, and the AI tool repeated it. The regional government's own application page does not state the residence rule, so the blog went unchallenged.</p></li>
-<li><p><strong>A renewal that doesn't exist.</strong> A US city's page says the commercial activity licence needed to open a restaurant never needs renewing. A restaurant-software blog said it must be renewed every year, and the AI tool told the resident so.</p></li>
+<li><p><strong>A renewal that doesn't exist.</strong> A US city's page says the commercial activity license needed to open a restaurant never needs renewing. A restaurant-software blog said it must be renewed every year, and the AI tool told the resident so.</p></li>
 </ul>
 <p><strong>How often:</strong> 3.3% of answers contained a wrong claim, and about half of those were about who qualifies or what something costs.</p>
-<p><strong>Why it matters:</strong> AI tools do not always prefer the official source, and residents cannot tell which source is right. Official pages win only when they state the rule completely and explicitly.</p></td>
+<p><strong>Why it matters:</strong> AI tools do not always prefer the official source, and residents cannot tell which source is right. Official pages are more likely to be used by AI to answer a question when they explicitly state a rule completely.</p></td>
 </tr>
 </tbody>
 </table>
@@ -275,7 +214,7 @@ Residents already ask AI tools how to get help from their government. When an an
 <td><p><strong>3. Official sites gave outdated information</strong></p>
 <ul>
 <li><p><strong>Two official pages that disagree.</strong> A US state's human services agency has a newer page explaining the 2025 federal changes to food assistance: refugees and asylees lose eligibility until they become permanent residents. Its older eligibility page still lists them as eligible. Three answers repeated the older page, two of them from AI tools restricted to official sites.</p></li>
-<li><p><strong>An old form still online.</strong> A 2022 block-party application still on a US city's website asks for 10 neighbours' signatures. The current form requires signatures from more than half of the affected households and written notice 15 days ahead. An application following the old form would be incomplete.</p></li>
+<li><p><strong>An old form still online.</strong> A 2022 block-party application still on a US city's website asks for 10 neighbors' signatures. The current form requires signatures from more than half of the affected households and written notice 15 days ahead. An application following the old form would be incomplete.</p></li>
 <li><p><strong>An old PDF with old hours.</strong> A US city's old sanitation guidelines say to put trash out between 7 and 10 PM the night before collection. The current page says between 5 and 7 PM.</p></li>
 </ul>
 <p><strong>How often:</strong> the answer keys found outdated official content in 58% of the 243 question topics checked and conflicting official pages in 57%. 10% of open-web answers cited an outdated official page; with official sites only, 3% did.</p>
@@ -283,6 +222,162 @@ Residents already ask AI tools how to get help from their government. When an an
 </tr>
 </tbody>
 </table>
+
+## Part 2. For technical teams
+
+Part 2 is for the digital services, IT, communications and content teams who carry out the Part 1 decisions. These recommendations build on the foundations in Part 1. Without them, AI features make outdated or disorganized content easier to reach.
+
+What technical teams should do
+
+**++ Use AI to support content authors.**
+
+**++ Enable AI features for residents:** AI search and Markdown versions of pages.
+
+**+++ Stay attuned to new approaches:** llms.txt, MCP servers and agent skills.
+
+**Glossary for technical teams**
+
+| **Term** | **Definition** |
+|----|----|
+| **Large Language Model (LLM)** | The foundational component of an AI tool that generates text based on its inputs. |
+| **Token** | A short piece of text and the unit an AI model processes. AI models are usually billed by the number of input and output tokens, so tokens are also a common measure of AI usage. |
+| **Embedding** | The translation of human-readable text into a mathematical representation (a vector) that captures the relationships between the meanings of words. |
+| **HTML** | The code a web page is written in. It carries both the content and instructions for how a browser should display it. |
+| **Markdown** | A plain-text format that keeps headings, lists and links and drops the layout code in HTML. |
+| **Headless browser** | A web browser run by a program, with no screen. AI tools use them to read and act on pages. |
+| **Model Context Protocol (MCP)** | An open standard that lets AI tools connect to and interact with other systems. |
+| **MCP server** | A service that uses MCP to give AI tools structured access to a specific system or body of content. |
+| **Agent skill** | A packaged set of instructions, sometimes with tools, that an AI agent loads to do a specific task. |
+| **robots.txt** | A file at the root of a website that tells crawlers which pages they may access. |
+| **Sitemap** | A file that lists a site’s pages and when each was last updated. |
+| **llms.txt** | A proposed file that describes a site’s structure for AI tools. |
+| **Web application firewall (WAF)** | A filter in front of a website that inspects incoming traffic and blocks abusive requests. |
+| **Bot detection and CAPTCHA** | Tools that try to tell people from automated programs. A CAPTCHA is a challenge, such as picking images, that a visitor must solve to continue. |
+| **“403 Forbidden”** | The response a web server sends when it refuses a request. |
+| **Natural language processing (NLP) and clustering** | Techniques for analyzing text. Clustering groups similar texts together, such as permit comments that describe the same experience. |
+| **Open-weight model** | An AI model whose parameters are published, so anyone can run it on their own computers. |
+| **Answer key** | In the audit, the complete official answer to a question, built from official sources before any AI tool answered. |
+| **Critical step** | A step that would send a resident the wrong way if it were missing or wrong, such as a required permit. |
+| **Tool call** | One action an AI tool takes while answering, such as running a search or opening a page. |
+| **Kappa** | A measure of agreement between two graders that discounts agreement expected by chance. Values of 0.8 and above are usually read as strong agreement. |
+| **Rank correlation** | A measure, from −1 to 1, of how closely two rankings move together. A value near −1 means one goes up as the other goes down. |
+| **Purposive sample** | A sample chosen to cover different kinds of governments, rather than drawn at random. |
+| **Search engine optimization (SEO)** | Writing and structuring pages so that search engines rank them for the questions people ask. |
+| **Fetch tool** | The tool an AI agent uses to open a web page. In the audit, it returned a model-written summary of the page rather than the page itself. |
+
+### How AI tools read government websites
+
+AI tools rarely read a government page the way a person does. The Claude tools in our audit work in two steps. A search tool returns a list of links and a model-written summary of the results. A fetch tool opens a page, converts it to text and passed it to a second, smaller model, which send back a short summary (a median of about 830 characters). The main AI tool answered the resident from those summaries and never saw the full page. GPT-6 Luna run its searches on OpenAI’s servers, so its logs show which pages it looked at but not what it read.
+
+This makes search results decisive. What ranks for a resident’s question is what the AI tool summarizes, and often the AI tool goes no further. In more than half of the open-web answers that cited an unofficial source, the AI tool never opened an unofficial page; the unofficial content arrived through search results. Official pages that state the current rule completely, under titles and descriptions written in residents’ words, are more likely to rank above blogs and third-party guides. A rule stated in one place also gives the summarizing model less to get wrong. Search engine optimization built on accurate and complete content helps residents find the official page, and it steers AI tools toward the official source instead of the open web.
+
+PDFs and other documents are harder still. In the audit, Claude tools tried to open 114 PDFs and could not read any of them. The fetch tool could not render 78 PDFs that appeared as compressed binary, and the rest were refused, missing, redirected or failed. On official sites alone, AI tools covered 30% of the steps whose official source was a PDF, against 58% of steps on HTML pages. On the open web the gap narrowed to 52% against 61%, because other websites restated what the PDFs said, with the risks described in Part 1. Fetch tools also stopped at redirects to another domain. Several city documents had moved to a separate file-hosting address, and in 6 of 7 cases the AI tool did not request the new address.
+
+For technical teams, this means:
+
+- Publish requirements, fees, deadlines and eligibility rules as HTML pages. Keep the PDF as the form to download, not the only place the rule is written.
+
+- Where a PDF has to stay, link to it from an HTML page that summarizes what it says. Text-based, tagged PDFs help screen readers, but the fetch tool in our audit could not read most PDFs at all.
+
+- Give pages titles and descriptions that name the service the way residents ask for it.
+
+- Keep document addresses stable. When files move, redirect within the same domain where you can.
+
+These results describe the AI tools used in the audit in November 2026. Other AI tools handle PDFs differently, and all of them change often, so test your own pages with the tools your residents use.
+
+### ++ Accelerate 4: Use AI to support content authors
+
+AI can show content teams where content fails residents and help restructure it, which stretches limited research capacity further.
+
+**Case study: Boston. Restaurateurs want to open restaurants, not get an electrical permit.**
+
+*Challenge:* Permits are filed one by one, by department. The City could not see the larger experiences residents were trying to complete.
+
+*What they did:* Boston combined traditional natural language processing (clustering) with LLM labeling of the free-text comments in its permitting system. This produced a classification of permit “experiences” (such as opening a restaurant) and applied it to historical permit data.
+
+*Result:* The City could measure how often 260 experiences occur and which administrative permits that are typically needed to complete these experiences. This approach enables the team focus interviews and other slow, specialized research where it mattered most.
+
+**Case study: New Jersey. One website, many audiences.**
+
+*Challenge:* The Division of Elections website serves campaigns, candidates, county election officials and voters. Only some information is relevant to each audience, and language familiar to one group puts off others.
+
+*What they did:* The Division worked with AI for Impact, a program of the Burnes Center for Social Impact at Northeastern University, to build MAX, a semantic accessibility tool. Tools like Google Lighthouse assess a site’s technical performance, but few tools assess whether content makes sense to its audience. MAX identifies which sections of the site target which audience. It can also simulate a visitor with a specific goal and report where that visitor gets stuck.
+
+*Result:* The Division of Elections was able to determine what elements of their website were relevant to specific audiences, what deadlines were relevant for campaigns or candidates versus voters.
+
+*These tools don’t replace user research. They help content teams decide where to focus it.*
+
+### ++ Accelerate 5: Enable AI features for residents
+
+**AI search.** AI represents language as vectors (embeddings) that place words and sentences with similar meanings close together, even when the text differs. “Barber shop” and “small business” share no words but are semantically close. Residents search in their own terms, not the terms government uses, and even well-researched content cannot anticipate every phrasing.
+
+AI search is not a chatbot. It returns a ranked list of the content most relevant to what a person is looking for. In Boston, AI search produced a 4x improvement in satisfaction with search results compared with the previous tool, reported as positive feedback by users of the search function, without any other configuration changes. AI search can be procured from vendors or enabled natively in many CMS platforms.
+
+**Markdown versions of pages.** AI tools read content as text. HTML carries layout and rendering instructions that matter to browsers but not to an AI tool, so an AI tool reading a typical web page processes many unnecessary tokens. Markdown keeps the content and its basic structure and drops the rest. Drupal and WordPress offer third-party modules that serve pages as Markdown with no extra work for content authors. One of the Drupal modules is Markdownify, enabling Markdown for pages without any further changes to the content. **Serving Markdown substantially reduces the tokens an AI tool needs to read a page, and with them its cost and energy use. Some comparisons available online cite 30% token consumption for Markdown compared to HTML.**
+
+**AI tools can misread layout.** Like screen readers, AI tools struggle when the visual layout does not match the underlying structure. AI models have made incredible progress in this regard, and some models will use multimodal capabilities to process how a page is rendered beyond the code, generating an image that is then analyzed. However, these types of errors impacted the performance of prototypes developed in my previous work. Examples include PDFs and pages where items appear side by side but are not related in the code (Figure 1).
+
+*Figure 1. A department contact page where two columns appear to pair each department with its grant programs. The HTML lists them separately, so a screen reader or AI tool reads them out of order.*
+
+### 
+
+### 
+
+### +++ Frontier 6: Stay attuned to new approaches
+
+AI tools such as ChatGPT and Claude browse through search engines and headless (non-visual) browsers. Many do not yet look for Markdown versions of a page automatically, though this is changing. Site owners can signal that a Markdown version exists.
+
+Today, AI tools have no standard way to learn how a government website is structured. Crawlers have long been guided by robots.txt, which controls access to pages, and by sitemaps, which list pages and when they were last updated. Three newer approaches are emerging:
+
+**llms.txt** is a proposed file that describes a site’s structure for AI tools. The State of Maryland may be the first government to publish one for Maryland.gov. Evidence so far suggests that major AI tools rarely read these files. They cost little to publish but should not be a priority.
+
+**MCP servers and agent skills** package a site’s structure, along with tools to parse it, for AI tools to use directly. For example, the immigration MCP server that I built with my sister, the immigration attorney Ana María Garcés (github.com/sgarcese/uscis-mcp), does this for USCIS policy content.
+
+**New protocols and standards** for agent access are likely. Assign someone to track them and revisit this section yearly.
+
+At their best, these approaches improve the experience of both AI agents and the people who rely on the information.
+
+Don’ts for technical teams
+
+**Don’t build MCP servers or chatbots that copy website content as a workaround for missing content management.** You will maintain two sources of truth, and they will drift apart.
+
+**Don’t confuse a chatbot with AI search.** Residents searching a site need ranked, current results.
+
+**Don’t let AI-generated content audits replace user research.** Complement your content management practices with AI, but research with users is the gold standard.
+
+**Don’t jump to frontier formats before the foundation.** A Markdown version of outdated content is still outdated.
+
+## Further Reading
+
+In 2026 we saw several incidents of AI tools accessing government information in Australia and the United States without proper authorization. Keeping AI tools away from restricted government information is another important area of work. Good content management practices reduce these risks. For instance, reviewing content before it is posted, a common CMS feature, and auditing links both lower the risk of a confidential document appearing on the website. There is also a growing need to detect abusive bots on government websites.
+
+The Beeck Center at Georgetown University has a great report, *Making Government a Trusted Source in AI Systems,* discussing how modern web application filters can block AI tools and bots more selectively. They also explain the different types of traffic that AI tools drive to government websites: scraping for model training, search indexing, and user traffic. The report shows differences in the traffic that different AI models send to government websites. There appears to be value in letting AI models access government information for training, but real-time access to rapidly changing information is also critical.
+
+<https://beeckcenter.georgetown.edu/report/making-government-a-trusted-source-in-ai-systems/>
+
+Another great article comes from the Open Government Partnership and POPVOX Foundation, *The Machine-Legible Record: In an Age of AI Agents, Government Open Data Needs an Update*. Municipal codes, zoning codes, budget books, state regulations and federal law are all critical information resources managed and published by governments, especially legislative branches. These documents are highly structured and usually hosted in specialized systems. This article calls for key improvements to these systems to enable AI access. MCP servers and other AI tools that provide structured and reliable access to regulatory information would complement the recommendations included in the *Roadmap for Agentic Interfaces*.
+
+https://medium.com/ogp-horizons/the-machine-legible-record-in-an-age-of-ai-agents-government-open-data-needs-an-update-35459cec9169
+
+# Appendix A: An Audit of City, State and Regional Government Websites
+
+This section was written by Claude Opus 5.5 based on an analysis directed by Santiago Garcés Escobar and built using Claude Code. It seemed fitting to use AI to assess how accessible government websites are to AI.
+
+The methodology and the findings, with the names of the audited governments redacted, are at <https://github.com/AI-Lab-for-Cities-at-Harvard/government-website-ai-audit>. Individual governments can contact the author to get their results or to request an audit.
+
+## What an audit of government websites found
+
+To test this roadmap against what residents actually experience, we asked AI tools the questions residents ask, on the websites of 39 governments in four countries. We graded every answer against a complete official answer.
+
+The main analysis uses three AI models that answered every question for every government, once with the open web and once restricted to official sites: 1,404 answers. We recorded:
+
+- every step each answer covered or missed;
+
+- every claim that would send a resident the wrong way;
+
+- every official website that refused the AI tool.
+
+The examples of wrong answers that were here are now in Part 1, under “What residents were told.”
 
 ### Key findings
 
@@ -311,7 +406,7 @@ The gap between the two shows how much an AI tool depends on the rest of the web
 *Share of the steps in a complete answer that AI tools covered (three models, same questions in both setups).*
 
 <figure>
-<img src="media/image1.png" title="Figure 1" style="width:6in;height:3.42708in" alt="Figure 1" />
+<img src="media/image16.png" title="Figure 1" alt="Figure 1" />
 <figcaption><p><strong>Figure A1.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
@@ -323,7 +418,7 @@ The same pattern holds step by step (partly covered steps count as half):
 | Step on a page that refused AI tools | 58%          | 37%                     |
 
 <figure>
-<img src="media/image2.png" title="Figure 2" style="width:6in;height:3.67708in" alt="Figure 2" />
+<img src="media/image17.png" title="Figure 2" alt="Figure 2" />
 <figcaption><p><strong>Figure A2.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
@@ -359,7 +454,7 @@ How often a step sat behind a refusal varied by population: about 30% of steps f
 Life experiences are goals that span several departments, such as opening a restaurant, moving, holding a block party or having a baby. Single-service questions include renewing a license or reporting a pothole. Life experiences scored about 12 points lower in both setups.
 
 <figure>
-<img src="media/image3.png" title="Figure 3" style="width:6in;height:3.67708in" alt="Figure 3" />
+<img src="media/image18.png" title="Figure 3" alt="Figure 3" />
 <figcaption><p><strong>Figure A3.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
@@ -369,7 +464,7 @@ Of the 104 life experiences where we could check, fewer than half (**49**) had a
 
 Only **7 of 39** governments let AI tools cover more than half of a complete answer from official sites alone. Compared with the other 32:
 
-- **Fewer websites:** the answer keys for our six questions drew on a median of **7** separate websites (**6** official), against **12** (**11** official).
+- **Fewer websites:** a complete answer relied on a median of **7** separate websites, against **12**.
 
 - **Less blocking:** a median of **3%** of steps sat behind a site that refused AI tools, against **9%**.
 
@@ -377,14 +472,14 @@ Only **7 of 39** governments let AI tools cover more than half of a complete ans
 
 - **CMS:** 71% run a CMS we could identify, against 94% of the rest, so having a CMS does not explain the gap.
 
-Among cities, the more official websites a city's answers were spread across, the less its own sites could answer. The rank correlation was **−0.69** for US cities and **−0.62** for cities elsewhere; for US cities, each additional official website went with about **3.8** fewer points of a complete answer (Figure A4). For regional governments the pattern was weak (−0.32): their answers span many agencies by design.
+Among cities, the more separate websites an answer was spread across, the less a city's own sites could answer. The rank correlation was **−0.84** for US cities and **−0.60** for cities elsewhere. For regional governments the pattern was weak (−0.30): their answers span many agencies by design.
 
 <figure>
-<img src="media/image4.png" title="Figure 4" style="width:6in;height:3.63542in" alt="Figure 4" />
+<img src="media/image19.png" title="Figure 4" alt="Figure 4" />
 <figcaption><p><strong>Figure A4.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
-Consolidating content on fewer, well-run sites, organised around what residents are trying to do, is what separated the best results.
+Consolidating content on fewer, well-run sites, organized around what residents are trying to do, is what separated the best results.
 
 **Teams behind the content.** We also looked for public evidence of the people and policies the roadmap calls for: a digital services team, staff dedicated to web content, and a published web content policy. Public evidence is incomplete, so we only counted what we could confirm on a page we opened.
 
@@ -416,7 +511,7 @@ These are shares of the 243 question topics we checked (a topic is one question 
 - Dead links or retired pages still linked or indexed: **8%**
 
 <figure>
-<img src="media/image5.png" title="Figure 5" style="width:6in;height:3.26042in" alt="Figure 5" />
+<img src="media/image20.png" title="Figure 5" alt="Figure 5" />
 <figcaption><p><strong>Figure A5.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
@@ -447,7 +542,7 @@ Three models answered the same 234 questions in both setups:
 | GPT-6 Luna (OpenAI) | 52% | 32% | 20 points | 22% | 2.6 / 5.1 |
 
 <figure>
-<img src="media/image6.png" title="Figure 6" style="width:6in;height:3.42708in" alt="Figure 6" />
+<img src="media/image21.png" title="Figure 6" alt="Figure 6" />
 <figcaption><p><strong>Figure A6.</strong> Source: website audit, November 2026. Aggregate results; no government is identified.</p></figcaption>
 </figure>
 
@@ -490,9 +585,9 @@ On official sites alone, sites with a detected CMS did no better than the 4 with
 | **+ Foundation 1:** content management system | **Supported for cities.** 35 of 39 sites run a CMS we could identify, but a CMS alone did not lead to better answers. What mattered was consolidation: cities whose answers lived on fewer websites did markedly better on their own sites. Outdated, conflicting and PDF-only content was common on CMS sites too. |
 | **+ Foundation 2:** content governance and policies | **Supported.** Outdated content (58% of topics), conflicting pages (57%) and rules that changed were behind many missed steps and wrong answers. Governments with a confirmed web content policy did better on their own sites (55% vs 30%, small groups). Archival schedules, review cycles and page owners target exactly these. |
 | **+ Foundation 3:** digital services teams; organise content around tasks | **Supported.** Life experiences scored about 12 points lower than single services, and fewer than half had a journey page. The governments whose own sites answered best kept answers on fewer websites. Governments with a confirmed digital services team scored higher on their own sites (45%) than those where none was found (24%); the evidence is directional. |
-| **++ Accelerate 4:** AI to support content authors | **Not tested by the audit.** It happens inside government. |
-| **++ Accelerate 5:** AI search and Markdown | **Not tested by the audit.** The audit did not test site search, and no site in the sample serves Markdown. Boston's 4x improvement in search satisfaction comes from outside the audit. |
-| **+++ Frontier 6:** llms.txt, MCP and agent skills | **Consistent with "track, don't prioritise".** Only 2 of 39 sites published llms.txt. The foundation gaps above are much larger. |
+| **++ Accelerate 4:** AI to support content authors | **Not tested.** It happens inside government. |
+| **++ Accelerate 5:** AI search and Markdown | **Not yet testable.** No site in the sample serves Markdown. The gap between open web and official sites only shows how much residents' AI tools rely on outside search engines today, and it varies by model from none to 20 points. |
+| **+++ Frontier 6:** llms.txt, MCP and agent skills | **Consistent with "track, don't prioritize".** Only 2 of 39 sites published llms.txt. The foundation gaps above are much larger. |
 | **Don't block AI tools** | **Strongly supported.** 37 of 39 governments block AI tools somewhere, 6 of them in robots.txt. On official sites alone, a refusal cost 17 points per step. On the open web, blocked information was found on other pages instead. |
 | **AI tools find outdated pages people wouldn't** | **Supported.** 10% of open-web answers cited an outdated official page. |
 | **Don't jump to frontier formats before the foundation** | **Consistent.** The failures we saw were foundation failures: missing, scattered, outdated or blocked content. |
@@ -525,7 +620,7 @@ Questions for Spanish-speaking governments were asked in Spanish. Three governme
 
 - Where graders found an error in an answer key, the key was corrected and the affected answers were regraded.
 
-**The teams behind the sites.** For each government we searched public sources (organisation charts, budgets, job postings, official pages) for a digital services team, dedicated web content staff, a chief digital or data officer and a published web content policy. A second check opened every source and kept only what a page confirmed.
+**The teams behind the sites.** For each government we searched public sources (organization charts, budgets, job postings, official pages) for a digital services team, dedicated web content staff, a chief digital or data officer and a published web content policy. A second check opened every source and kept only what a page confirmed.
 
 **The sample.** 39 governments in four countries:
 

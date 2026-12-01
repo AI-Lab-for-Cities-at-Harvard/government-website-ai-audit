@@ -16,7 +16,6 @@ MD = SITE.parent / "report" / "Roadmap_Agentic_Interfaces_Content.md"
 # Words the web edition leaves out on purpose, with the reason. Each entry is matched exactly (in context);
 # an entry that no longer matches anything is reported so the list stays honest.
 OMITTED = [
-    (("result",), "the New Jersey case study's empty 'Result:' line (no result yet); the author asked to drop it"),
 ]
 VOID = {"br", "img", "hr", "meta", "link", "input", "col", "source", "wbr"}
 

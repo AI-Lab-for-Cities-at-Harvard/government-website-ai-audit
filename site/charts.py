@@ -7,7 +7,7 @@ import csv
 import html
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = next(p for p in (Path(__file__).resolve().parent.parent / d for d in ("findings_data", "data")) if p.exists())   # "data" in the published repository
 OPEN, OFFICIAL = "#8C8276", "#A51C30"
 
 

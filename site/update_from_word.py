@@ -63,6 +63,28 @@ def md_words(text):
     return words(m)
 
 
+def normalize_figures(text, media):
+    """Word drafts from v4 on carry screenshots of the web edition's own visuals.
+    Appendix figures are retitled "Figure N" from their "Figure AN." caption, so the web edition
+    draws its chart in their place. Standalone images (diagrams the web edition already draws)
+    are dropped, and media files nothing refers to are deleted."""
+    def retitle(m):
+        n = re.search(r"<strong>Figure A(\d+)\.</strong>", m[0])
+        if not n:
+            return m[0]
+        return re.sub(r'<img [^>]*/>', f'<img src="{re.search(r"src=\"([^\"]+)\"", m[0])[1]}" title="Figure {n[1]}" alt="Figure {n[1]}" />', m[0], count=1)
+    text = re.sub(r"<figure>.*?</figure>", retitle, text, flags=re.S)
+    parts = re.split(r"(<figure>.*?</figure>)", text, flags=re.S)
+    parts = [p if p.startswith("<figure>") else re.sub(r"(?m)^<img [^>]*/>\n\n?", "", p) for p in parts]
+    text = "".join(parts)
+    used = set(re.findall(r'src="media/([^"]+)"', text)) | set(re.findall(r"\]\(media/([^)]+)\)", text))
+    if media.exists():
+        for f in media.iterdir():
+            if f.name not in used:
+                f.unlink()
+    return text
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("docx", type=Path)
@@ -82,6 +104,7 @@ def main():
     run(["pandoc", "-f", "docx", "-t", "gfm", "--wrap=none", "--track-changes=accept",
          "--extract-media=report", str(a.docx.resolve()), "-o", str(MD)])
     text = MD.read_text().replace("](report/media/", "](media/").replace('src="report/media/', 'src="media/')
+    text = normalize_figures(text, media)
     MD.write_text(text)
     print(f"   wrote {MD.relative_to(ROOT)}")
 

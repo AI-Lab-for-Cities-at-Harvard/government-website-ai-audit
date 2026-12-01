@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 DIAGRAMS = Path(__file__).resolve().parent / "src" / "diagrams"
+PUBLISHED = ("2026-12-01", "December 1, 2026")   # date shown on the cover; update when a new draft is published
 
 MATURITY = {"+": ("Foundation", "foundation"), "++": ("Accelerate", "accelerate"), "+++": ("Frontier", "frontier")}
 REC_RE = re.compile(r"^(\+{1,3})\s+(Foundation|Accelerate|Frontier)\s+(\d):\s*(.*)$")
@@ -24,6 +25,7 @@ class Context:
     pending_table: dict = field(default_factory=dict)   # figure number -> data table html
     figure_caption: dict = field(default_factory=dict)  # block index of a caption absorbed into a figure
     consumed: set = field(default_factory=set)
+    donts_placed: bool = False
 
 
 def diagram(name, **subs):
@@ -89,7 +91,7 @@ def cover(ctx, title, subtitle, byline):
     <div class="cover-by">
       <p class="cover-author">{html.escape(by[0][:len("Written by")]) if by and by[0].startswith("Written by") else ""} <span class="cover-name">{html.escape(author)}</span></p>
       {rest}
-      <p class="cover-lab" data-added>AI Lab for Cities at Harvard University · 2026</p>
+      <p class="cover-lab" data-added>AI Lab for Cities at Harvard University · Published <time datetime="{PUBLISHED[0]}">{PUBLISHED[1]}</time></p>
     </div>
     {diagram("cover")}
     <nav class="cover-parts" aria-label="Series" data-added>
@@ -180,6 +182,8 @@ def after_paragraph(ctx, t):
     """Diagrams from the PDF edition, placed after the paragraph they illustrate."""
     for prefix, name in PLACEMENTS:
         if t.startswith(prefix):
+            if name == "donts":
+                ctx.donts_placed = True
             return diagram(name)
     return ""
 
@@ -188,10 +192,14 @@ def after_paragraph(ctx, t):
 PLACEMENTS = [
     ("A CMS lets many content authors publish at scale", "lifecycle"),
     ("Most cities and states tend to have multiple content management systems", "squares"),
+    ("Most cities and states have multiple content management systems", "squares"),   # v4 wording
     ("Residents do not experience government the way", "restaurant"),
     ("Websites had usually been owned in a partnership", "orgchart"),
+    ("Websites have usually been owned jointly", "orgchart"),   # v4 wording
+    ("Protecting public infrastructure from abusive traffic", "donts"),   # v4: the blocking section moved to Part 1
     ("**AI search.** AI represents", "search"),
     ("**Markdown versions of pages.**", "markdown"),
+    ("AI tools such as ChatGPT and Claude browse through search engines", "markdown-link"),
 ]
 BEFORE = [
     ("AI search is not a chatbot", "stat-4x"),
@@ -270,10 +278,20 @@ def hook(ctx, i, b):
         return {"html": f'<div class="terms wide"><h3 class="terms-head" id="terms">{ctx.inline(t[2:-2])}</h3><dl>{"".join(rows)}</dl></div>', "next": j}
 
     # What governments should do: the six recommendations
-    if b["t"] == "p" and pl == "What governments should do":
-        idx = run_of(ctx, i + 1, lambda x: re.match(r"\*\*\+{1,3} ", x))
+    # v4 splits it: Part 1 (recommendations 1-3 and "Don't block") and Part 2 (4-6)
+    if b["t"] == "p" and pl in ("What governments should do", "What Mayors and Governors should do", "What technical teams should do"):
+        first = 4 if pl.startswith("What technical") else 1
+        idx = run_of(ctx, i + 1, lambda x: re.match(r"\*\*(\+{1,3} |Don’t |Don't )", x))
         items = []
-        for n, k in enumerate(idx, 1):
+        for n, k in enumerate(idx, first):
+            dm = re.match(r"\*\*(Don.t .+?)\*\*(.*)", blocks[k]["text"])
+            if dm:
+                sid = re.sub(r"[^a-z0-9]+", "-", ctx.plain(dm[1]).lower().replace("’", "").replace("'", "")).strip("-")
+                items.append(
+                    f'<li class="rec-row rec-row--dont"><span class="rec-row-num" data-added aria-hidden="true">✕</span>'
+                    f'<span class="rec-row-badge" aria-hidden="true"></span> '
+                    f'<a class="rec-row-text" href="#{sid}-h"><strong>{html.escape(dm[1])}</strong>{ctx.inline(dm[2])}</a></li>')
+                continue
             m = re.match(r"\*\*(\+{1,3}) (.+?)\*\*(.*)", blocks[k]["text"])
             name, cls = MATURITY[m[1]]
             word, vid = verdict_for_rec(ctx, n)
@@ -284,7 +302,7 @@ def hook(ctx, i, b):
                 f'<span class="badge badge--{cls} rec-row-badge">{m[1]}<span data-added> {name}</span></span> '
                 f'<a class="rec-row-text" href="#{target}"><strong>{html.escape(m[2])}</strong>{ctx.inline(m[3])}</a>'
                 f'{v}</li>')
-        head = (f'<h3 class="recs-head" id="what-governments-should-do">{html.escape(pl)}</h3>'
+        head = (f'<h3 class="recs-head" id="{re.sub(r"[^a-z]+", "-", pl.lower()).strip("-")}">{html.escape(pl)}</h3>'
                 f'<p class="recs-legend" data-added>Each recommendation links to its section; the second label is what the audit in Appendix A found.</p>')
         return {"html": f'<div class="recs wide">{head}<ol class="rec-list">{"".join(items)}</ol></div>', "next": idx[-1] + 1}
 
@@ -331,11 +349,11 @@ def hook(ctx, i, b):
         return {"html": f'<div class="approaches wide">{"".join(rows)}</div>' + diagram("llms-txt"), "next": idx[-1] + 1}
 
     # Don'ts
-    if b["t"] == "p" and pl in ("Don’ts", "Don'ts"):
+    if b["t"] == "p" and (pl in ("Don’ts", "Don'ts") or pl.startswith(("Don’ts for", "Don'ts for"))):
         idx = run_of(ctx, i + 1, lambda x: x.startswith("**Don"))
         items = "".join(f"<li>{ctx.inline(blocks[k]['text'])}</li>" for k in idx)
         return {"open": (3, f'<h3 id="donts-h">{html.escape(pl)}</h3>', "donts", "donts", html.escape(pl)),
-                "html": f'<ul class="dont-list">{items}</ul>{diagram("donts")}', "next": idx[-1] + 1}
+                "html": f'<ul class="dont-list">{items}</ul>' + ("" if ctx.donts_placed else diagram("donts")), "next": idx[-1] + 1}
 
     # Figure 1 (main text): caption paragraph for the PDF's diagram
     if b["t"] == "p" and t.startswith("*Figure 1."):
@@ -357,6 +375,10 @@ def table(ctx, i, rows):
     head = ctx.plain(rows[0][0])
     if head.startswith("Roadmap recommendation"):
         return verdict_table(ctx, rows)
+    if head == "Term" and len(rows[0]) == 2:   # v4 glossaries
+        items = "".join(f"<div><dt>{ctx.inline(r[0].replace('**', ''))}</dt> <dd>{ctx.inline(r[1])}</dd></div>" for r in rows[1:])
+        cols = "".join(f"<span>{ctx.inline(c.replace('**', ''))}</span>" for c in rows[0])
+        return f'<div class="terms terms--glossary wide"><p class="terms-cols">{cols}</p><dl>{items}</dl></div>'
     nxt = [k for k in range(i + 1, min(i + 4, len(ctx.blocks)))]
     fig = next((k for k in nxt if ctx.blocks[k]["t"] == "rawfigure"), None)
     cap_i = i + 1 if i + 1 < len(ctx.blocks) and ctx.blocks[i + 1]["t"] == "p" and re.fullmatch(r"\*[^*].*\*", ctx.blocks[i + 1]["text"].strip()) else None
